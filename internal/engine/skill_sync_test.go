@@ -141,3 +141,66 @@ func TestRenderAllSkillsDeploysMotionGraphics(t *testing.T) {
 		})
 	}
 }
+
+func TestRenderAllSkillsDeploysCloudflareSecurityAudit(t *testing.T) {
+	const name = "dotagent-cloudflare-security-audit"
+	refs := []string{
+		"ATTACK-CLASSES.md",
+		"DIFF-REVIEW.md",
+		"UNIT-REVIEW.md",
+		"advise.cjs",
+		"diff-review/gate.cjs",
+		"unit-review/plan-units.cjs",
+		"SOURCE.md",
+	}
+
+	root := t.TempDir()
+	dotgenDir := filepath.Join(root, ".dotagen")
+	projectDir := filepath.Join(root, "project")
+
+	skillsDir := filepath.Join(dotgenDir, "skills")
+	for _, rel := range skillsrc.ListSkillFiles(name) {
+		data, err := skillsrc.ReadSkillFile(name + "/" + rel)
+		require.NoError(t, err)
+		out := filepath.Join(skillsDir, name, rel)
+		require.NoError(t, os.MkdirAll(filepath.Dir(out), 0o755))
+		require.NoError(t, os.WriteFile(out, data, 0o644))
+	}
+	sk, err := skill.ParseSkillDir(filepath.Join(skillsDir, name))
+	require.NoError(t, err)
+	require.NotNil(t, sk)
+
+	cfg := &config.Config{
+		Targets: []string{"claude-code", "cursor"},
+		Skills: map[string]config.SkillConfig{
+			name: {Targets: config.StringOrSlice{"all"}},
+		},
+	}
+	renderer := NewRenderer(platform.NewRegistry())
+	results, err := renderer.RenderAllSkills([]skill.Skill{*sk}, cfg, dotgenDir, projectDir)
+	require.NoError(t, err)
+	require.Len(t, results, 2)
+
+	for _, res := range results {
+		rendered, err := os.ReadFile(filepath.Join(res.GeneratedPath, "SKILL.md"))
+		require.NoError(t, err, res.Target)
+		require.Contains(t, string(rendered), "Find vulnerabilities that violate a real trust boundary", res.Target)
+		for _, rel := range refs {
+			want, err := skillsrc.ReadSkillFile(name + "/" + rel)
+			require.NoError(t, err, res.Target)
+			got, err := os.ReadFile(filepath.Join(res.GeneratedPath, rel))
+			require.NoError(t, err, res.Target)
+			require.Equal(t, want, got, "%s %s", res.Target, rel)
+		}
+		if runtime.GOOS == "windows" {
+			continue
+		}
+		linkTarget, err := os.Readlink(res.SymlinkPath)
+		require.NoError(t, err, res.Target)
+		wantAbs, err := filepath.EvalSymlinks(res.GeneratedPath)
+		require.NoError(t, err, res.Target)
+		gotAbs, err := filepath.EvalSymlinks(linkTarget)
+		require.NoError(t, err, res.Target)
+		require.Equal(t, wantAbs, gotAbs, res.Target)
+	}
+}
