@@ -321,8 +321,29 @@ Shows the state of each agent/skill on each platform:
 | `dotagen skill create <name>` | Create a new skill directory with scaffold SKILL.md |
 | `dotagen skill delete <name>` | Delete a skill directory and config entry |
 | `dotagen serve` | Start web dashboard at `http://localhost:7890` |
+| `dotagen mcp` | Run stdio MCP server for on-demand skill/agent discovery |
 | `dotagen update` | Update dotagen to the latest version |
 | `dotagen version` | Print version |
+
+## MCP Server (Lazy Skill & Agent Loading)
+
+Run `dotagen mcp` to expose a lightweight stdio MCP server (~464 tokens upfront instead of loading all 847 skills & 203 agents into the system prompt):
+
+```json
+{
+  "mcpServers": {
+    "dotagen": {
+      "command": "dotagen",
+      "args": ["mcp"]
+    }
+  }
+}
+```
+
+Tools exposed:
+- `search_skills` / `get_skill` — search and load a single `SKILL.md` (with `references/` list) on demand
+- `search_agents` / `get_agent` — search and load a single sub-agent definition on demand
+- `enable_item` — enable a skill or agent on a platform (or `all`) and create its symlink
 
 ## Web Dashboard
 

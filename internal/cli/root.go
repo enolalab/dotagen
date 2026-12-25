@@ -25,6 +25,7 @@ Gemini CLI, GitHub Copilot, OpenCode, Windsurf`,
 			"version":    true,
 			"help":       true,
 			"completion": true,
+			"mcp":        true,
 		}
 		if skip[cmd.Name()] {
 			return nil
