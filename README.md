@@ -116,7 +116,7 @@ dotagen --version
 
 ## Built-in Skills
 
-dotagen ships with **846 skills** from **62 vendors** and **203 built-in agents**. Most skills are sourced from the [awesome-agent-skills](https://github.com/enolalabs/awesome-agent-skills) registry and [obra/superpowers](https://github.com/obra/superpowers); [Hallmark](https://github.com/Nutlope/hallmark), [answer-me-with-html](https://github.com/QingYunA/answer-me-with-html), [claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill), [remotion-motion-graphics-skill](https://github.com/fernandokaraka/remotion-motion-graphics-skill) and [security-audit-skill](https://github.com/cloudflare/security-audit-skill) are separately pinned MIT snapshots from Nutlope, QingYunA, haidrrrry, fernandokaraka and Cloudflare respectively; game-development agents and skills come from [claude-code-game-studios](https://github.com/donchitos/claude-code-game-studios). They are injected automatically when you run `dotagen init`.
+dotagen ships with **847 skills** from **62 vendors** and **203 built-in agents**. Most skills are sourced from the [awesome-agent-skills](https://github.com/enolalabs/awesome-agent-skills) registry and [obra/superpowers](https://github.com/obra/superpowers); [Hallmark](https://github.com/Nutlope/hallmark), [answer-me-with-html](https://github.com/QingYunA/answer-me-with-html), [claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill), [remotion-motion-graphics-skill](https://github.com/fernandokaraka/remotion-motion-graphics-skill) and [security-audit-skill](https://github.com/cloudflare/security-audit-skill) are separately pinned MIT snapshots from Nutlope, QingYunA, haidrrrry, fernandokaraka and Cloudflare respectively; game-development agents and skills come from [claude-code-game-studios](https://github.com/donchitos/claude-code-game-studios). They are injected automatically when you run `dotagen init`.
 
 📚 Detailed per-agent/per-skill descriptions for the curated bundles (Game Studios, VoltAgent, mattpocock) live in [docs/CATALOG.md](docs/CATALOG.md) ([Tiếng Việt](docs/CATALOG.vi.md)).
 
@@ -126,7 +126,7 @@ All skills are **disabled by default**. You decide which skills to enable and fo
 
 | Category | Count |
 |---|---|
-| Developer Tools | 191 |
+| Developer Tools | 192 |
 | Product & Strategy | 137 |
 | AI & Machine Learning | 87 |
 | Game Development | 73 |
@@ -229,13 +229,13 @@ Built-in skills use the `dotagent:` prefix:
 dotagen init
 ```
 
-Creates `.dotagen/` with all 846 built-in skills and a config file where everything is disabled by default:
+Creates `.dotagen/` with all 847 built-in skills and a config file where everything is disabled by default:
 
 ```
 .dotagen/
 ├── config.yaml       # Configuration — set targets to enable skills
 ├── agents/           # Your custom agent definitions (*.md)
-├── skills/           # 846 built-in skill directories (dotagent-*/SKILL.md)
+├── skills/           # 847 built-in skill directories (dotagent-*/SKILL.md)
 ├── .generated/       # Rendered output (git-ignored)
 └── .gitignore
 ```
@@ -313,7 +313,7 @@ Shows the state of each agent/skill on each platform:
 
 | Command | Description |
 |---|---|
-| `dotagen init` | Initialize `.dotagen/` with 846 built-in skills (all disabled) |
+| `dotagen init` | Initialize `.dotagen/` with 847 built-in skills (all disabled) |
 | `dotagen sync [target]` | Render & symlink agents and skills. Optionally specify a target platform |
 | `dotagen status` | Show sync status of all agents and skills |
 | `dotagen clean` | Remove all generated files and symlinks (agents + skills) |
@@ -557,7 +557,7 @@ make clean     # Remove build artifacts
 │       └── static/
 ├── skillsrc/                    # Built-in skills (go:embed)
 │   ├── embed.go
-│   └── data/                    # 846 skill directories
+│   └── data/                    # 847 skill directories
 ├── scripts/
 │   ├── fetch-official-skills.py # Skill fetcher from awesome-agent-skills
 │   └── import-game-studios.py   # Importer for claude-code-game-studios agents/skills

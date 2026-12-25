@@ -1,0 +1,914 @@
+# dotagen Skill Index
+
+Auto-generated catalog of **846 built-in skills** across **15 categories**. Do not edit manually; regenerate with `python3 scripts/generate-skill-index.py`.
+
+## Category Summary
+
+| Category | Count |
+|---|---|
+| Developer Tools | 191 |
+| Product & Strategy | 137 |
+| AI & Machine Learning | 87 |
+| Game Development | 73 |
+| Testing & QA | 60 |
+| Cloud & Infrastructure | 56 |
+| Backend & APIs | 53 |
+| DevOps & Monitoring | 35 |
+| Productivity & Collaboration | 32 |
+| Frontend & UI | 25 |
+| Databases & Data | 24 |
+| Security | 22 |
+| Documents & Content | 20 |
+| Search & Web | 16 |
+| Mobile & Desktop | 15 |
+
+## Developer Tools
+
+- `dotagent-enolalabs-plan-review` [enolalabs]: Run a risk-based, token-efficient review of an implementation plan. Defaults to focused review…
+- `dotagent-enolalabs-spec-review` [enolalabs]: Run a risk-based, token-efficient review of a product or architecture spec. Defaults to…
+- `dotagent-garrytan-autoplan` [garrytan]: One command, fully reviewed plan: runs CEO → design → eng review automatically
+- `dotagent-garrytan-benchmark` [garrytan]: Performance Engineer: baseline page load times, Core Web Vitals, and resource sizes
+- `dotagent-garrytan-browse` [garrytan]: Real Chromium browser for QA: real clicks, real screenshots, ~100ms per command
+- `dotagent-garrytan-canary` [garrytan]: SRE post-deploy monitoring: watches for console errors, performance regressions, and page…
+- `dotagent-garrytan-careful` [garrytan]: Safety Guardrails: warns before destructive commands (rm -rf, DROP TABLE, force-push)
+- `dotagent-garrytan-codex` [garrytan]: Second Opinion via OpenAI Codex CLI: review, adversarial challenge, and open consultation
+- `dotagent-garrytan-cso` [garrytan]: Chief Security Officer: OWASP Top 10 + STRIDE threat model with zero false-positive exclusions
+- `dotagent-garrytan-design-consultation` [garrytan]: Build a complete design system from scratch with creative risks and realistic product mockups
+- `dotagent-garrytan-design-review` [garrytan]: Designer Who Codes: visual audit then fixes with atomic commits and before/after screenshots
+- `dotagent-garrytan-document-release` [garrytan]: Technical Writer: update all project docs to match what you just shipped
+- `dotagent-garrytan-freeze` [garrytan]: Edit Lock: restrict file edits to one directory while debugging
+- `dotagent-garrytan-gstack-upgrade` [garrytan]: Self-Updater: upgrade gstack to latest version
+- `dotagent-garrytan-guard` [garrytan]: Full Safety: /careful + /freeze in one command for maximum safety
+- `dotagent-garrytan-investigate` [garrytan]: Systematic root-cause debugging: no fixes without investigation, traces data flow, tests…
+- `dotagent-garrytan-land-and-deploy` [garrytan]: Merge the PR, wait for CI and deploy, verify production health
+- `dotagent-garrytan-office-hours` [garrytan]: YC Office Hours: six forcing questions that reframe your product before you write code
+- `dotagent-garrytan-plan-ceo-review` [garrytan]: CEO/Founder plan review with four modes: Expansion, Selective Expansion, Hold Scope, Reduction
+- `dotagent-garrytan-plan-design-review` [garrytan]: Senior Designer review: rates each design dimension 0-10, explains what a 10 looks like, AI…
+- `dotagent-garrytan-plan-eng-review` [garrytan]: Eng Manager review: lock in architecture, data flow, diagrams, edge cases, and tests
+- `dotagent-garrytan-qa` [garrytan]: QA Lead: test your app, find bugs, fix them with atomic commits, auto-generate regression tests
+- `dotagent-garrytan-qa-only` [garrytan]: QA Reporter: same methodology as /qa but report only, no code changes
+- `dotagent-garrytan-retro` [garrytan]: Eng Manager weekly retro with per-person breakdowns and shipping streaks
+- `dotagent-garrytan-review` [garrytan]: Staff Engineer code review: finds bugs that pass CI but blow up in production
+- `dotagent-garrytan-setup-browser-cookies` [garrytan]: Import cookies from your real browser into the headless session
+- `dotagent-garrytan-setup-deploy` [garrytan]: Deploy Configurator: one-time setup for /land-and-deploy
+- `dotagent-garrytan-ship` [garrytan]: Release Engineer: sync main, run tests, audit coverage, push, open PR
+- `dotagent-garrytan-unfreeze` [garrytan]: Unlock: remove the /freeze boundary
+- `dotagent-mattpocock-ask-matt` [mattpocock]: Ask which skill or flow fits your situation. A router over the skills in this repo.
+- `dotagent-mattpocock-codebase-design` [mattpocock]: Shared vocabulary for designing deep modules. Use when the user wants to design or improve a…
+- `dotagent-mattpocock-domain-modeling` [mattpocock]: Build and sharpen a project's domain model. Use when the user wants to pin down domain…
+- `dotagent-mattpocock-git-guardrails-claude-code` [mattpocock]: Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch…
+- `dotagent-mattpocock-implement` [mattpocock]: Implement a piece of work based on a spec or set of tickets.
+- `dotagent-mattpocock-improve-codebase-architecture` [mattpocock]: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill…
+- `dotagent-mattpocock-migrate-to-shoehorn` [mattpocock]: Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user…
+- `dotagent-mattpocock-prototype` [mattpocock]: Build a throwaway prototype to answer a design question. Use when the user wants to…
+- `dotagent-mattpocock-resolving-merge-conflicts` [mattpocock]: Use when you need to resolve an in-progress git merge/rebase conflict.
+- `dotagent-mattpocock-scaffold-exercises` [mattpocock]: Create exercise directory structures with sections, problems, solutions, and explainers that…
+- `dotagent-mattpocock-setup-pre-commit` [mattpocock]: Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the…
+- `dotagent-mattpocock-writing-great-skills` [mattpocock]: Reference for writing and editing skills well — the vocabulary and principles that make a…
+- `dotagent-microsoft-agent-framework-azure-ai-py` [microsoft]: Agent Framework for Azure AI Foundry
+- `dotagent-microsoft-azure-ai-anomalydetector-java` [microsoft]: Anomaly detection applications
+- `dotagent-microsoft-azure-ai-contentsafety-java` [microsoft]: Content moderation and safety
+- `dotagent-microsoft-azure-ai-contentsafety-py` [microsoft]: Harmful content detection
+- `dotagent-microsoft-azure-ai-contentsafety-ts` [microsoft]: Content safety for text and images
+- `dotagent-microsoft-azure-ai-contentunderstanding-py` [microsoft]: Multimodal content extraction
+- `dotagent-microsoft-azure-ai-document-intelligence-dotnet` [microsoft]: Document text, table, and data extraction
+- `dotagent-microsoft-azure-ai-document-intelligence-ts` [microsoft]: Document text and table extraction
+- `dotagent-microsoft-azure-ai-formrecognizer-java` [microsoft]: Document analysis and form extraction
+- `dotagent-microsoft-azure-ai-ml-py` [microsoft]: Azure ML workspace and job management
+- `dotagent-microsoft-azure-ai-openai-dotnet` [microsoft]: GPT-4, embeddings, DALL-E, and Whisper client
+- `dotagent-microsoft-azure-ai-projects-dotnet` [microsoft]: AI Foundry project management SDK
+- `dotagent-microsoft-azure-ai-projects-java` [microsoft]: AI Foundry project management
+- `dotagent-microsoft-azure-ai-projects-py` [microsoft]: AI Foundry project client and agents
+- `dotagent-microsoft-azure-ai-projects-ts` [microsoft]: AI Foundry project client and agents
+- `dotagent-microsoft-azure-ai-textanalytics-py` [microsoft]: NLP: sentiment, entities, key phrases
+- `dotagent-microsoft-azure-ai-transcription-py` [microsoft]: Speech-to-text transcription
+- `dotagent-microsoft-azure-ai-translation-document-py` [microsoft]: Batch document translation
+- `dotagent-microsoft-azure-ai-translation-text-py` [microsoft]: Real-time text translation
+- `dotagent-microsoft-azure-ai-translation-ts` [microsoft]: Text and document translation
+- `dotagent-microsoft-azure-ai-vision-imageanalysis-java` [microsoft]: Image captioning, OCR, and object detection
+- `dotagent-microsoft-azure-ai-vision-imageanalysis-py` [microsoft]: Image captions, tags, OCR, objects
+- `dotagent-microsoft-azure-ai-voicelive-dotnet` [microsoft]: Real-time bidirectional voice AI
+- `dotagent-microsoft-azure-ai-voicelive-java` [microsoft]: Real-time bidirectional voice AI
+- `dotagent-microsoft-azure-ai-voicelive-py` [microsoft]: Real-time bidirectional voice AI
+- `dotagent-microsoft-azure-ai-voicelive-ts` [microsoft]: Real-time bidirectional voice AI
+- `dotagent-microsoft-azure-appconfiguration-java` [microsoft]: Centralized app configuration management
+- `dotagent-microsoft-azure-appconfiguration-py` [microsoft]: Feature flags and dynamic settings
+- `dotagent-microsoft-azure-appconfiguration-ts` [microsoft]: App config, feature flags, dynamic refresh
+- `dotagent-microsoft-azure-communication-callautomation-java` [microsoft]: Call automation with IVR and AI
+- `dotagent-microsoft-azure-communication-callingserver-java` [microsoft]: CallingServer legacy SDK
+- `dotagent-microsoft-azure-communication-chat-java` [microsoft]: Real-time chat with threads and receipts
+- `dotagent-microsoft-azure-communication-common-java` [microsoft]: Communication Services common utilities
+- `dotagent-microsoft-azure-communication-sms-java` [microsoft]: SMS sending and delivery reports
+- `dotagent-microsoft-azure-compute-batch-java` [microsoft]: Large-scale parallel and HPC batch jobs
+- `dotagent-microsoft-azure-containerregistry-py` [microsoft]: Container image and registry management
+- `dotagent-microsoft-azure-cosmos-db-py` [microsoft]: Cosmos DB with Python/FastAPI patterns
+- `dotagent-microsoft-azure-cosmos-java` [microsoft]: Cosmos DB NoSQL with global distribution
+- `dotagent-microsoft-azure-cosmos-py` [microsoft]: Cosmos DB NoSQL client library
+- `dotagent-microsoft-azure-cosmos-rust` [microsoft]: Cosmos DB NoSQL client
+- `dotagent-microsoft-azure-cosmos-ts` [microsoft]: Cosmos DB NoSQL CRUD and queries
+- `dotagent-microsoft-azure-data-tables-java` [microsoft]: NoSQL key-value table storage
+- `dotagent-microsoft-azure-data-tables-py` [microsoft]: NoSQL key-value table storage
+- `dotagent-microsoft-azure-eventgrid-dotnet` [microsoft]: Event Grid topic and domain publishing
+- `dotagent-microsoft-azure-eventgrid-java` [microsoft]: Event-driven pub/sub messaging
+- `dotagent-microsoft-azure-eventgrid-py` [microsoft]: Event-driven pub/sub routing
+- `dotagent-microsoft-azure-eventhub-dotnet` [microsoft]: High-throughput event streaming
+- `dotagent-microsoft-azure-eventhub-java` [microsoft]: Real-time high-throughput streaming
+- `dotagent-microsoft-azure-eventhub-py` [microsoft]: High-throughput event streaming
+- `dotagent-microsoft-azure-eventhub-rust` [microsoft]: Event Hubs streaming client
+- `dotagent-microsoft-azure-eventhub-ts` [microsoft]: High-throughput event streaming
+- `dotagent-microsoft-azure-identity-dotnet` [microsoft]: Microsoft Entra ID authentication
+- `dotagent-microsoft-azure-identity-java` [microsoft]: Microsoft Entra ID authentication
+- `dotagent-microsoft-azure-identity-py` [microsoft]: Microsoft Entra ID authentication
+- `dotagent-microsoft-azure-identity-rust` [microsoft]: Microsoft Entra ID authentication
+- `dotagent-microsoft-azure-identity-ts` [microsoft]: Microsoft Entra ID authentication
+- `dotagent-microsoft-azure-keyvault-certificates-rust` [microsoft]: Key Vault certificate management
+- `dotagent-microsoft-azure-keyvault-keys-rust` [microsoft]: Key Vault cryptographic key management
+- `dotagent-microsoft-azure-keyvault-keys-ts` [microsoft]: Cryptographic key management
+- `dotagent-microsoft-azure-keyvault-py` [microsoft]: Secrets, keys, and certificate management
+- `dotagent-microsoft-azure-keyvault-secrets-rust` [microsoft]: Key Vault secret storage
+- `dotagent-microsoft-azure-keyvault-secrets-ts` [microsoft]: Secret storage and retrieval
+- `dotagent-microsoft-azure-maps-search-dotnet` [microsoft]: Geocoding, routing, and weather services
+- `dotagent-microsoft-azure-messaging-webpubsub-java` [microsoft]: Real-time WebSocket messaging
+- `dotagent-microsoft-azure-messaging-webpubsubservice-py` [microsoft]: Real-time WebSocket messaging
+- `dotagent-microsoft-azure-mgmt-apicenter-dotnet` [microsoft]: API inventory and governance
+- `dotagent-microsoft-azure-mgmt-apicenter-py` [microsoft]: API inventory and governance
+- `dotagent-microsoft-azure-mgmt-apimanagement-dotnet` [microsoft]: API Management provisioning via ARM
+- `dotagent-microsoft-azure-mgmt-apimanagement-py` [microsoft]: API Management service administration
+- `dotagent-microsoft-azure-mgmt-applicationinsights-dotnet` [microsoft]: Application Insights resource management
+- `dotagent-microsoft-azure-mgmt-arizeaiobservabilityeval-dotnet` [microsoft]: Arize AI observability management
+- `dotagent-microsoft-azure-mgmt-botservice-dotnet` [microsoft]: Bot Service provisioning via ARM
+- `dotagent-microsoft-azure-mgmt-botservice-py` [microsoft]: Bot Service resource management
+- `dotagent-microsoft-azure-mgmt-fabric-dotnet` [microsoft]: Microsoft Fabric capacity management
+- `dotagent-microsoft-azure-mgmt-fabric-py` [microsoft]: Microsoft Fabric capacity management
+- `dotagent-microsoft-azure-mgmt-mongodbatlas-dotnet` [microsoft]: MongoDB Atlas as ARM resources
+- `dotagent-microsoft-azure-mgmt-weightsandbiases-dotnet` [microsoft]: Weights & Biases deployment management
+- `dotagent-microsoft-azure-microsoft-playwright-testing-ts` [microsoft]: Playwright tests at scale on Azure
+- `dotagent-microsoft-azure-monitor-ingestion-java` [microsoft]: Custom log ingestion to Azure Monitor
+- `dotagent-microsoft-azure-monitor-ingestion-py` [microsoft]: Custom log ingestion to Azure Monitor
+- `dotagent-microsoft-azure-monitor-opentelemetry-exporter-java` [microsoft]: OpenTelemetry export to Azure Monitor
+- `dotagent-microsoft-azure-monitor-opentelemetry-exporter-py` [microsoft]: OpenTelemetry export to Application Insights
+- `dotagent-microsoft-azure-monitor-opentelemetry-py` [microsoft]: One-line Application Insights setup
+- `dotagent-microsoft-azure-monitor-opentelemetry-ts` [microsoft]: Application Insights tracing and metrics
+- `dotagent-microsoft-azure-monitor-query-java` [microsoft]: Query Azure Monitor logs and metrics
+- `dotagent-microsoft-azure-monitor-query-py` [microsoft]: Query Azure Monitor logs and metrics
+- `dotagent-microsoft-azure-postgres-ts` [microsoft]: PostgreSQL Flexible Server connection
+- `dotagent-microsoft-azure-resource-manager-cosmosdb-dotnet` [microsoft]: Cosmos DB resource provisioning
+- `dotagent-microsoft-azure-resource-manager-durabletask-dotnet` [microsoft]: Durable Task Scheduler management
+- `dotagent-microsoft-azure-resource-manager-mysql-dotnet` [microsoft]: MySQL Flexible Server management
+- `dotagent-microsoft-azure-resource-manager-playwright-dotnet` [microsoft]: Playwright Testing workspace management
+- `dotagent-microsoft-azure-resource-manager-postgresql-dotnet` [microsoft]: PostgreSQL Flexible Server management
+- `dotagent-microsoft-azure-resource-manager-redis-dotnet` [microsoft]: Azure Cache for Redis provisioning
+- `dotagent-microsoft-azure-resource-manager-sql-dotnet` [microsoft]: Azure SQL resource management
+- `dotagent-microsoft-azure-search-documents-dotnet` [microsoft]: Full-text, vector, and hybrid search
+- `dotagent-microsoft-azure-search-documents-py` [microsoft]: Full-text, vector, and hybrid search
+- `dotagent-microsoft-azure-search-documents-ts` [microsoft]: Vector/hybrid search with semantic ranking
+- `dotagent-microsoft-azure-security-keyvault-keys-dotnet` [microsoft]: Cryptographic key management
+- `dotagent-microsoft-azure-security-keyvault-keys-java` [microsoft]: Cryptographic key management
+- `dotagent-microsoft-azure-security-keyvault-secrets-java` [microsoft]: Secret management for passwords and keys
+- `dotagent-microsoft-azure-servicebus-dotnet` [microsoft]: Enterprise messaging with queues and topics
+- `dotagent-microsoft-azure-servicebus-py` [microsoft]: Enterprise messaging with queues and topics
+- `dotagent-microsoft-azure-servicebus-ts` [microsoft]: Messaging with queues and topics
+- `dotagent-microsoft-azure-speech-to-text-rest-py` [microsoft]: REST speech-to-text for short audio
+- `dotagent-microsoft-azure-storage-blob-java` [microsoft]: Blob storage for file management
+- `dotagent-microsoft-azure-storage-blob-py` [microsoft]: Blob object storage client
+- `dotagent-microsoft-azure-storage-blob-rust` [microsoft]: Blob object storage client
+- `dotagent-microsoft-azure-storage-blob-ts` [microsoft]: Blob upload, download, and management
+- `dotagent-microsoft-azure-storage-file-datalake-py` [microsoft]: Hierarchical data lake storage
+- `dotagent-microsoft-azure-storage-file-share-py` [microsoft]: SMB file share management
+- `dotagent-microsoft-azure-storage-file-share-ts` [microsoft]: SMB file share operations
+- `dotagent-microsoft-azure-storage-queue-py` [microsoft]: Simple message queuing
+- `dotagent-microsoft-azure-storage-queue-ts` [microsoft]: Queue message operations
+- `dotagent-microsoft-azure-web-pubsub-ts` [microsoft]: Real-time WebSocket pub/sub messaging
+- `dotagent-microsoft-cloud-solution-architect` [microsoft]: Design well-architected Azure cloud systems
+- `dotagent-microsoft-continual-learning` [microsoft]: Continual learning patterns for Azure AI
+- `dotagent-microsoft-copilot-sdk` [microsoft]: Build applications powered by GitHub Copilot SDK
+- `dotagent-microsoft-entra-agent-id` [microsoft]: Microsoft Entra Agent ID OAuth2 identities via Graph API
+- `dotagent-microsoft-fastapi-router-py` [microsoft]: FastAPI routers with CRUD and auth
+- `dotagent-microsoft-frontend-design-review` [microsoft]: Review and create distinctive frontend interfaces
+- `dotagent-microsoft-frontend-ui-dark-ts` [microsoft]: Dark-themed React with Tailwind and animations
+- `dotagent-microsoft-github-issue-creator` [microsoft]: Structured GitHub issue reports from notes
+- `dotagent-microsoft-m365-agents-dotnet` [microsoft]: M365, Teams, and Copilot Studio agents
+- `dotagent-microsoft-m365-agents-py` [microsoft]: M365, Teams, and Copilot Studio agents
+- `dotagent-microsoft-m365-agents-ts` [microsoft]: M365, Teams, and Copilot Studio agents
+- `dotagent-microsoft-mcp-builder` [microsoft]: MCP server creation guide for LLM tool integration
+- `dotagent-microsoft-microsoft-azure-webjobs-extensions-authentication-events-dotnet` [microsoft]: Entra ID custom auth events handler
+- `dotagent-microsoft-podcast-generation` [microsoft]: AI podcast audio with Azure OpenAI Realtime API
+- `dotagent-microsoft-pydantic-models-py` [microsoft]: Pydantic models for API schemas
+- `dotagent-microsoft-react-flow-node-ts` [microsoft]: React Flow node components with Zustand
+- `dotagent-microsoft-skill-creator` [microsoft]: Guide for creating effective skills for AI coding agents
+- `dotagent-microsoft-zustand-store-ts` [microsoft]: Zustand stores with middleware patterns
+- `dotagent-superpowers-brainstorming` [superpowers]: You MUST use this before any creative work - creating features, building components, adding…
+- `dotagent-superpowers-dispatching-parallel-agents` [superpowers]: Use when facing 2+ independent tasks that can be worked on without shared state or sequential…
+- `dotagent-superpowers-executing-plans` [superpowers]: Use when you have a written implementation plan to execute in a separate session with review…
+- `dotagent-superpowers-finishing-a-development-branch` [superpowers]: Use when implementation is complete, all tests pass, and you need to decide how to integrate…
+- `dotagent-superpowers-receiving-code-review` [superpowers]: Use when receiving code review feedback, before implementing suggestions, especially if…
+- `dotagent-superpowers-requesting-code-review` [superpowers]: Use when completing tasks, implementing major features, or before merging to verify work meets…
+- `dotagent-superpowers-subagent-driven-development` [superpowers]: Use when executing implementation plans with independent tasks in the current session
+- `dotagent-superpowers-systematic-debugging` [superpowers]: Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+- `dotagent-superpowers-test-driven-development` [superpowers]: Use when implementing any feature or bugfix, before writing implementation code
+- `dotagent-superpowers-using-git-worktrees` [superpowers]: Use when starting feature work that needs isolation from current workspace or before executing…
+- `dotagent-superpowers-using-superpowers` [superpowers]: Use when starting any conversation - establishes how to find and use skills, requiring skill…
+- `dotagent-superpowers-verification-before-completion` [superpowers]: Use when about to claim work is complete, fixed, or passing, before committing or creating PRs…
+- `dotagent-superpowers-writing-plans` [superpowers]: Use when you have a spec or requirements for a multi-step task, before touching code
+- `dotagent-superpowers-writing-skills` [superpowers]: Use when creating new skills, editing existing skills, or verifying skills work before…
+- `dotagent-voltagent-create-voltagent` [voltagent]: Project setup guide with CLI and manual steps
+- `dotagent-voltagent-voltagent-best-practices` [voltagent]: Architecture and usage patterns for agents, workflows, memory, and servers
+- `dotagent-voltagent-voltagent-core-reference` [voltagent]: Reference for the VoltAgent class options and lifecycle methods
+- `dotagent-voltagent-voltagent-docs-bundle` [voltagent]: Lookup embedded docs from @voltagent/core for version-matched documentation
+
+## Product & Strategy
+
+- `dotagent-coreyhaines31-ad-creative` [coreyhaines31]: Generate and iterate ad creative including headlines, descriptions, and primary text
+- `dotagent-coreyhaines31-ai-seo` [coreyhaines31]: Optimize content to appear in AI-generated answers and LLM search results
+- `dotagent-coreyhaines31-churn-prevention` [coreyhaines31]: Build cancellation flows, save offers, and recover failed payments
+- `dotagent-coreyhaines31-cold-email` [coreyhaines31]: Write B2B cold emails and follow-up sequences that convert
+- `dotagent-coreyhaines31-content-strategy` [coreyhaines31]: Plan content strategy and decide what topics and formats to prioritize
+- `dotagent-coreyhaines31-copy-editing` [coreyhaines31]: Edit and improve existing marketing copy for clarity and impact
+- `dotagent-coreyhaines31-copywriting` [coreyhaines31]: Write and rewrite marketing copy for landing pages, homepages, and ads
+- `dotagent-coreyhaines31-marketing-ideas` [coreyhaines31]: Generate marketing strategies and campaign ideas for SaaS products
+- `dotagent-coreyhaines31-marketing-psychology` [coreyhaines31]: Apply psychological principles and behavioral science to copy and design
+- `dotagent-coreyhaines31-programmatic-seo` [coreyhaines31]: Build SEO-driven page templates for large-scale content generation
+- `dotagent-coreyhaines31-revops` [coreyhaines31]: Streamline revenue operations, lead lifecycle, and marketing-to-sales handoff
+- `dotagent-coreyhaines31-sales-enablement` [coreyhaines31]: Create pitch decks, one-pagers, objection handling docs, and demo scripts
+- `dotagent-coreyhaines31-seo-audit` [coreyhaines31]: Audit and diagnose technical and on-page SEO issues on a site
+- `dotagent-coreyhaines31-site-architecture` [coreyhaines31]: Plan and restructure page hierarchy, navigation, and URL structure
+- `dotagent-deanpeters-acquisition-channel-advisor` [deanpeters]: Evaluate channels using unit economics and recommend scale/test/kill decisions
+- `dotagent-deanpeters-ai-shaped-readiness-advisor` [deanpeters]: Assess automation vs. redesign opportunities across five competencies
+- `dotagent-deanpeters-altitude-horizon-framework` [deanpeters]: Navigate the PM→Director mindset shift covering scope, time horizons, and failure modes
+- `dotagent-deanpeters-business-health-diagnostic` [deanpeters]: Diagnose SaaS health, identify red flags, and prioritize recovery actions
+- `dotagent-deanpeters-company-research` [deanpeters]: Deep-dive competitor or company analysis
+- `dotagent-deanpeters-context-engineering-advisor` [deanpeters]: Diagnose context stuffing vs. engineering and guide memory and retrieval design
+- `dotagent-deanpeters-customer-journey-map` [deanpeters]: Map customer experience across touchpoints using the NNGroup framework
+- `dotagent-deanpeters-customer-journey-mapping-workshop` [deanpeters]: Guide journey mapping sessions with pain point identification
+- `dotagent-deanpeters-director-readiness-advisor` [deanpeters]: Coach the PM→Director transition across four key situations
+- `dotagent-deanpeters-discovery-interview-prep` [deanpeters]: Plan customer interviews using Mom Test style based on research goals
+- `dotagent-deanpeters-discovery-process` [deanpeters]: Full discovery cycle: frame problem → research → synthesize → validate (3-4 weeks)
+- `dotagent-deanpeters-eol-message` [deanpeters]: Communicate product or feature deprecation gracefully
+- `dotagent-deanpeters-epic-breakdown-advisor` [deanpeters]: Split epics into stories using Richard Lawrence's 9 splitting patterns
+- `dotagent-deanpeters-epic-hypothesis` [deanpeters]: Turn initiatives into testable hypotheses with measurable success metrics
+- `dotagent-deanpeters-executive-onboarding-playbook` [deanpeters]: 30-60-90 day diagnostic playbook for VP/CPO onboarding transitions
+- `dotagent-deanpeters-feature-investment-advisor` [deanpeters]: Evaluate features using ROI and strategic value scoring
+- `dotagent-deanpeters-finance-based-pricing-advisor` [deanpeters]: Evaluate pricing changes using financial impact analysis
+- `dotagent-deanpeters-finance-metrics-quickref` [deanpeters]: Reference guide for 32+ SaaS finance metrics with formulas and benchmarks
+- `dotagent-deanpeters-jobs-to-be-done` [deanpeters]: Understand customer objectives using the JTBD framework
+- `dotagent-deanpeters-lean-ux-canvas` [deanpeters]: Set up hypothesis-driven planning using Jeff Gothelf's Lean UX Canvas v2
+- `dotagent-deanpeters-opportunity-solution-tree` [deanpeters]: Generate opportunities and solutions and recommend proof-of-concept tests
+- `dotagent-deanpeters-pestel-analysis` [deanpeters]: Analyze external factors across Political, Economic, Social, Tech, Environmental, and Legal…
+- `dotagent-deanpeters-pol-probe` [deanpeters]: Define lightweight validation experiments to test hypotheses
+- `dotagent-deanpeters-pol-probe-advisor` [deanpeters]: Recommend prototype type: Feasibility, Task-Focused, Narrative, Synthetic, or Vibe
+- `dotagent-deanpeters-positioning-statement` [deanpeters]: Define target audience, problem solved, and differentiation using Geoffrey Moore's framework
+- `dotagent-deanpeters-positioning-workshop` [deanpeters]: Guide positioning definition with adaptive discovery questions
+- `dotagent-deanpeters-prd-development` [deanpeters]: Structured PRD process: problem → personas → solution → metrics → stories (2-4 days)
+- `dotagent-deanpeters-press-release` [deanpeters]: Clarify product vision with a future press release using Amazon's Working Backwards method
+- `dotagent-deanpeters-prioritization-advisor` [deanpeters]: Recommend the right prioritization framework (RICE, ICE, Kano, etc.) for your situation
+- `dotagent-deanpeters-problem-framing-canvas` [deanpeters]: Lead through MITRE Problem Framing: Look Inward, Outward, and Reframe
+- `dotagent-deanpeters-problem-statement` [deanpeters]: Frame customer problems with evidence before jumping to solutions
+- `dotagent-deanpeters-product-strategy-session` [deanpeters]: Full strategy session: positioning → framing → exploration → roadmap (2-4 weeks)
+- `dotagent-deanpeters-proto-persona` [deanpeters]: Create hypothesis-driven personas before conducting full research
+- `dotagent-deanpeters-recommendation-canvas` [deanpeters]: Document AI-powered product recommendations
+- `dotagent-deanpeters-roadmap-planning` [deanpeters]: Strategic roadmap process: inputs → epics → prioritize → sequence → communicate (1-2 weeks)
+- `dotagent-deanpeters-saas-economics-efficiency-metrics` [deanpeters]: Calculate unit economics and capital efficiency including CAC, LTV, payback, and Rule of 40
+- `dotagent-deanpeters-saas-revenue-growth-metrics` [deanpeters]: Track revenue, retention, and growth metrics including MRR/ARR, churn, NRR, and expansion
+- `dotagent-deanpeters-skill-authoring-workflow` [deanpeters]: Meta workflow for authoring skills: choose path → validate → update docs → package
+- `dotagent-deanpeters-storyboard` [deanpeters]: Visualize user journeys with 6-frame narrative storyboards
+- `dotagent-deanpeters-tam-sam-som-calculator` [deanpeters]: Project market size with real-world data and citations
+- `dotagent-deanpeters-user-story` [deanpeters]: Write user stories with acceptance criteria using Mike Cohn and Gherkin formats
+- `dotagent-deanpeters-user-story-mapping` [deanpeters]: Organize stories by user workflow using Jeff Patton's story mapping approach
+- `dotagent-deanpeters-user-story-mapping-workshop` [deanpeters]: Walk through creating story maps with backbone and release slices
+- `dotagent-deanpeters-user-story-splitting` [deanpeters]: Break down large stories using 8 proven splitting patterns
+- `dotagent-deanpeters-vp-cpo-readiness-advisor` [deanpeters]: Coach the Director→VP/CPO transition including a CEO interview framework
+- `dotagent-deanpeters-workshop-facilitation` [deanpeters]: Add step-by-step facilitation with numbered recommendations to any workshop
+- `dotagent-phuryn-ab-test-analysis` [phuryn]: Analyze A/B test results with statistical significance and recommendations
+- `dotagent-phuryn-analyze-feature-requests` [phuryn]: Prioritize feature requests by theme, impact, effort, and risk
+- `dotagent-phuryn-ansoff-matrix` [phuryn]: Ansoff Matrix analysis across 4 growth strategy quadrants
+- `dotagent-phuryn-beachhead-segment` [phuryn]: Identify the first beachhead market segment for product launch
+- `dotagent-phuryn-brainstorm-experiments-existing` [phuryn]: Design experiments to test assumptions for existing products
+- `dotagent-phuryn-brainstorm-experiments-new` [phuryn]: Design lean pretotypes for new product validation
+- `dotagent-phuryn-brainstorm-ideas-existing` [phuryn]: Brainstorm product ideas from PM, Designer, Engineer perspectives
+- `dotagent-phuryn-brainstorm-ideas-new` [phuryn]: Brainstorm feature ideas for new products in early discovery
+- `dotagent-phuryn-brainstorm-okrs` [phuryn]: Brainstorm team OKRs aligned with company objectives
+- `dotagent-phuryn-business-model` [phuryn]: Generate Business Model Canvas with all 9 building blocks
+- `dotagent-phuryn-cohort-analysis` [phuryn]: Cohort retention curves, feature adoption, and segment insights
+- `dotagent-phuryn-competitive-battlecard` [phuryn]: Create sales-ready battlecards against specific competitors
+- `dotagent-phuryn-competitor-analysis` [phuryn]: Analyze competitors with strengths, weaknesses, and differentiation
+- `dotagent-phuryn-create-prd` [phuryn]: Create a PRD with 8-section template covering problem to release
+- `dotagent-phuryn-customer-journey-map` [phuryn]: Map customer journeys with touchpoints, emotions, and opportunities
+- `dotagent-phuryn-draft-nda` [phuryn]: Draft NDAs covering information types, jurisdiction, and clauses
+- `dotagent-phuryn-dummy-dataset` [phuryn]: Generate realistic dummy datasets in CSV, JSON, or SQL
+- `dotagent-phuryn-grammar-check` [phuryn]: Identify grammar and flow errors with targeted fix suggestions
+- `dotagent-phuryn-growth-loops` [phuryn]: Identify growth loops across 5 flywheel types for traction
+- `dotagent-phuryn-gtm-motions` [phuryn]: Identify best GTM motions across 7 types including PLG and ABM
+- `dotagent-phuryn-gtm-strategy` [phuryn]: Create GTM strategy with channels, messaging, and launch timeline
+- `dotagent-phuryn-ideal-customer-profile` [phuryn]: Identify ICP with demographics, behaviors, and JTBD
+- `dotagent-phuryn-identify-assumptions-existing` [phuryn]: Identify risky assumptions across Value, Usability, Viability, Feasibility
+- `dotagent-phuryn-identify-assumptions-new` [phuryn]: Identify risky assumptions for new products across 8 risk categories
+- `dotagent-phuryn-interview-script` [phuryn]: Create structured customer interview scripts with JTBD probing
+- `dotagent-phuryn-job-stories` [phuryn]: Create job stories with acceptance criteria in JTBD format
+- `dotagent-phuryn-lean-canvas` [phuryn]: Generate Lean Canvas with problem, solution, UVP, and metrics
+- `dotagent-phuryn-market-segments` [phuryn]: Identify 3-5 customer segments with JTBD and product fit
+- `dotagent-phuryn-market-sizing` [phuryn]: Estimate TAM, SAM, SOM with top-down and bottom-up approaches
+- `dotagent-phuryn-marketing-ideas` [phuryn]: Generate 5 creative, cost-effective marketing ideas with rationale
+- `dotagent-phuryn-metrics-dashboard` [phuryn]: Define product metrics dashboard with sources and alert thresholds
+- `dotagent-phuryn-monetization-strategy` [phuryn]: Brainstorm 3-5 monetization strategies with validation experiments
+- `dotagent-phuryn-north-star-metric` [phuryn]: Define North Star Metric and input metrics constellation
+- `dotagent-phuryn-opportunity-solution-tree` [phuryn]: Build Opportunity Solution Trees based on Teresa Torres' method
+- `dotagent-phuryn-outcome-roadmap` [phuryn]: Transform output roadmaps into outcome-focused strategic plans
+- `dotagent-phuryn-pestle-analysis` [phuryn]: PESTLE analysis across Political, Economic, Social, Tech, Legal, Environmental
+- `dotagent-phuryn-porters-five-forces` [phuryn]: Porter's Five Forces competitive analysis with strategic insights
+- `dotagent-phuryn-positioning-ideas` [phuryn]: Brainstorm positioning ideas differentiated from competitors
+- `dotagent-phuryn-pre-mortem` [phuryn]: Run pre-mortem risk analysis on PRDs and launch plans
+- `dotagent-phuryn-pricing-strategy` [phuryn]: Design pricing strategies with competitive analysis and WTP estimation
+- `dotagent-phuryn-prioritization-frameworks` [phuryn]: Reference guide to 9 prioritization frameworks with templates
+- `dotagent-phuryn-prioritize-assumptions` [phuryn]: Prioritize assumptions with Impact × Risk matrix and experiments
+- `dotagent-phuryn-prioritize-features` [phuryn]: Prioritize backlog by impact, effort, risk, and strategic alignment
+- `dotagent-phuryn-privacy-policy` [phuryn]: Draft privacy policies with GDPR compliance considerations
+- `dotagent-phuryn-product-name` [phuryn]: Brainstorm 5 memorable product names aligned to brand values
+- `dotagent-phuryn-product-strategy` [phuryn]: Create product strategy using 9-section Product Strategy Canvas
+- `dotagent-phuryn-product-vision` [phuryn]: Brainstorm inspiring, achievable product vision statements
+- `dotagent-phuryn-release-notes` [phuryn]: Generate user-facing release notes from tickets or changelogs
+- `dotagent-phuryn-retro` [phuryn]: Facilitate structured sprint retrospectives with action items
+- `dotagent-phuryn-review-resume` [phuryn]: PM resume review against 10 best practices including XYZ+S formula
+- `dotagent-phuryn-sentiment-analysis` [phuryn]: Analyze user feedback with sentiment scores and JTBD insights
+- `dotagent-phuryn-sprint-plan` [phuryn]: Plan sprints with capacity, story selection, and risk mapping
+- `dotagent-phuryn-sql-queries` [phuryn]: Generate SQL queries from natural language across major dialects
+- `dotagent-phuryn-stakeholder-map` [phuryn]: Build stakeholder maps with power/interest grid and comms plan
+- `dotagent-phuryn-startup-canvas` [phuryn]: Generate Startup Canvas combining Product Strategy and Business Model
+- `dotagent-phuryn-summarize-interview` [phuryn]: Summarize interview transcripts with JTBD and action items
+- `dotagent-phuryn-summarize-meeting` [phuryn]: Summarize meeting transcripts into structured notes and actions
+- `dotagent-phuryn-swot-analysis` [phuryn]: SWOT analysis with actionable recommendations per quadrant
+- `dotagent-phuryn-test-scenarios` [phuryn]: Create comprehensive test scenarios from user stories
+- `dotagent-phuryn-user-personas` [phuryn]: Create 3 user personas with JTBD, pains, and gains
+- `dotagent-phuryn-user-segmentation` [phuryn]: Segment users by behavior, JTBD, and needs from feedback data
+- `dotagent-phuryn-user-stories` [phuryn]: Create INVEST-compliant user stories with 3 C's structure
+- `dotagent-phuryn-value-prop-statements` [phuryn]: Generate value prop statements for marketing, sales, and onboarding
+- `dotagent-phuryn-value-proposition` [phuryn]: Design value propositions using 6-part JTBD template
+- `dotagent-phuryn-wwas` [phuryn]: Create backlog items in Why-What-Acceptance format
+- `dotagent-realkimbarrett-ad-angle-multiplier` [realkimbarrett]: Expand a core idea into multiple distinct ad angles for creative testing
+- `dotagent-realkimbarrett-avatar-extraction` [realkimbarrett]: Define exactly who the buyer is, what they want, what they've tried, and what's driving their…
+- `dotagent-realkimbarrett-conversion-path-builder` [realkimbarrett]: Design the optimal funnel from click to conversion and booked calls
+- `dotagent-realkimbarrett-full-funnel-campaign-orchestrator` [realkimbarrett]: Coordinate all skills to build a complete ads + funnel campaign end-to-end
+- `dotagent-realkimbarrett-generic-language-killer` [realkimbarrett]: Remove vague, corporate, or AI-sounding language and replace it with clear, specific, human…
+- `dotagent-realkimbarrett-headline-matrix` [realkimbarrett]: Generate high-performing headline variations across different angles
+- `dotagent-realkimbarrett-mechanism-builder` [realkimbarrett]: Explain why your solution works and others failed with a unique mechanism
+- `dotagent-realkimbarrett-objection-crusher` [realkimbarrett]: Identify and neutralize buyer objections and hesitation
+- `dotagent-realkimbarrett-offer-extraction` [realkimbarrett]: Turn a product or service into a compelling, high-converting offer
+- `dotagent-realkimbarrett-performance-diagnosis` [realkimbarrett]: Diagnose why campaigns are underperforming — low conversion, high CPL, bad ads
+- `dotagent-realkimbarrett-schwartz-awareness-mapper` [realkimbarrett]: Determine audience awareness level and the correct messaging approach
+- `dotagent-realkimbarrett-scroll-stopping-creative` [realkimbarrett]: Create ad concepts that stop attention in the first 3 seconds
+
+## AI & Machine Learning
+
+- `dotagent-fal-ai-community-fal-workflow` [fal-ai-community]: Generate workflow JSON files for chaining AI models
+- `dotagent-google-gemini-gemini-api-dev` [google-gemini]: Best practices for developing Gemini-powered apps using the Gemini API
+- `dotagent-google-gemini-gemini-interactions-api` [google-gemini]: Building apps with the Gemini Interactions API for text, chat, streaming, and image generation
+- `dotagent-google-gemini-gemini-live-api-dev` [google-gemini]: Building real-time bidirectional streaming apps with the Gemini Live API
+- `dotagent-huggingface-hf-cli` [huggingface]: HF CLI tool for Hub operations
+- `dotagent-huggingface-hugging-face-datasets` [huggingface]: Create and manage datasets with configs and SQL querying
+- `dotagent-huggingface-hugging-face-paper-publisher` [huggingface]: Publish papers on HF Hub with model/dataset links
+- `dotagent-huggingface-hugging-face-tool-builder` [huggingface]: Build reusable scripts for HF API operations
+- `dotagent-huggingface-hugging-face-trackio` [huggingface]: Track ML experiments with real-time dashboards
+- `dotagent-huggingface-hugging-face-vision-trainer` [huggingface]: Train vision models on HF infrastructure
+- `dotagent-huggingface-huggingface-gradio` [huggingface]: Build Gradio apps and deploy to HF Spaces
+- `dotagent-minimax-ai-android-native-dev` [MiniMax-AI]: dotagent:MiniMax-AI:android-native-dev — Android native development with Kotlin/Jetpack Compose, Material Design 3, and accessibility
+- `dotagent-minimax-ai-frontend-dev` [MiniMax-AI]: dotagent:MiniMax-AI:frontend-dev — Full-stack frontend with cinematic animations, AI-generated media via MiniMax API, and…
+- `dotagent-minimax-ai-fullstack-dev` [MiniMax-AI]: dotagent:MiniMax-AI:fullstack-dev — Backend architecture with REST API design, auth flows, real-time features, and database…
+- `dotagent-minimax-ai-gif-sticker-maker` [MiniMax-AI]: dotagent:MiniMax-AI:gif-sticker-maker — Convert photos into animated GIF stickers in Funko Pop / Pop Mart style via MiniMax API
+- `dotagent-minimax-ai-ios-application-dev` [MiniMax-AI]: dotagent:MiniMax-AI:ios-application-dev — iOS development with UIKit, SnapKit, and SwiftUI covering navigation, Dark Mode, and HIG…
+- `dotagent-minimax-ai-minimax-docx` [MiniMax-AI]: dotagent:MiniMax-AI:minimax-docx — Professional DOCX document creation and editing using OpenXML SDK
+- `dotagent-minimax-ai-minimax-pdf` [MiniMax-AI]: dotagent:MiniMax-AI:minimax-pdf — Generate, fill, and reformat PDFs with a token-based design system and 15 cover styles
+- `dotagent-minimax-ai-minimax-xlsx` [MiniMax-AI]: dotagent:MiniMax-AI:minimax-xlsx — Create, read, analyze, and validate Excel/spreadsheet files with zero format loss
+- `dotagent-minimax-ai-pptx-generator` [MiniMax-AI]: dotagent:MiniMax-AI:pptx-generator — Create and edit PowerPoint presentations from scratch with PptxGenJS
+- `dotagent-minimax-ai-shader-dev` [MiniMax-AI]: dotagent:MiniMax-AI:shader-dev — GLSL shader techniques for ray marching, fluid simulation, particle systems, and procedural…
+- `dotagent-nvidia-cuda-q-cudaq-guide` [NVIDIA]: dotagent:NVIDIA:CUDA-Q:cudaq-guide — CUDA-Q onboarding guide for installation, test programs, GPU simulation, QPU hardware, and…
+- `dotagent-nvidia-cuopt-cuopt-developer` [NVIDIA]: dotagent:NVIDIA:cuopt:cuopt-developer — Modify, build, test, debug, and contribute to NVIDIA cuOpt (C++/CUDA, Python, server, CI).
+- `dotagent-nvidia-cuopt-cuopt-install` [NVIDIA]: dotagent:NVIDIA:cuopt:cuopt-install — Install cuOpt for Python, C, or as a server (pip, conda, Docker) — system requirements…
+- `dotagent-nvidia-cuopt-cuopt-routing-api-python` [NVIDIA]: dotagent:NVIDIA:cuopt:cuopt-routing-api-python — Vehicle routing (VRP, TSP, PDP) with cuOpt — Python API only.
+- `dotagent-nvidia-cuopt-cuopt-server-api-python` [NVIDIA]: dotagent:NVIDIA:cuopt:cuopt-server-api-python — cuOpt REST server — start server, endpoints, Python/curl client examples.
+- `dotagent-nvidia-cuopt-cuopt-user-rules` [NVIDIA]: dotagent:NVIDIA:cuopt:cuopt-user-rules — Base rules for end users calling NVIDIA cuOpt (routing/LP/MILP/QP/install/server).
+- `dotagent-nvidia-dali-dali-dynamic-mode` [NVIDIA]: dotagent:NVIDIA:DALI:dali-dynamic-mode — Use when writing DALI data loading or preprocessing code with…
+- `dotagent-nvidia-deepstream-deepstream-dev` [NVIDIA]: dotagent:NVIDIA:deepstream:deepstream-dev — NVIDIA DeepStream SDK 9.0 development with Python pyservicemaker API.
+- `dotagent-nvidia-deepstream-deepstream-import-vision-model` [NVIDIA]: dotagent:NVIDIA:deepstream:deepstream-import-vision-model — > Use this skill to bring any vision model from HuggingFace or NVIDIA NGC into an NVIDIA…
+- `dotagent-nvidia-nemo-rl-launch-nemo-rl` [NVIDIA]: dotagent:NVIDIA:NeMo-RL:launch-nemo-rl — Playbook for launching, monitoring, stopping, and debugging NeMo-RL recipes on a Kubernetes…
+- `dotagent-nvidia-rag-rag-blueprint` [NVIDIA]: dotagent:NVIDIA:rag:rag-blueprint — \"NVIDIA RAG Blueprint — deploy, configure, troubleshoot, and manage.
+- `dotagent-openai-aspnet-core` [openai]: Build, review, and architect ASP.NET Core apps (Blazor, MVC, Minimal APIs, etc.)
+- `dotagent-openai-chatgpt-apps` [openai]: Build, scaffold, and troubleshoot ChatGPT Apps SDK apps with MCP server and widget UI
+- `dotagent-openai-cloudflare-deploy` [openai]: Deploy apps to Cloudflare using Workers, Pages, and platform services
+- `dotagent-openai-figma` [openai]: Use the Figma MCP server to fetch design context and translate nodes into production code
+- `dotagent-openai-figma-code-connect-components` [openai]: Connect Figma design components to code components using Code Connect
+- `dotagent-openai-figma-create-design-system-rules` [openai]: Rules for implementing Figma designs using the Figma MCP server
+- `dotagent-openai-figma-create-new-file` [openai]: Create a new blank Figma file or FigJam file
+- `dotagent-openai-figma-generate-design` [openai]: Translate app pages and layouts into Figma using design system tokens
+- `dotagent-openai-figma-generate-library` [openai]: Build or update a professional-grade design system in Figma from a codebase
+- `dotagent-openai-figma-implement-design` [openai]: Translate Figma designs into production-ready code with 1:1 visual fidelity
+- `dotagent-openai-figma-use` [openai]: Prerequisite skill for every use_figma tool call — write/read actions in Figma context
+- `dotagent-openai-gh-address-comments` [openai]: Address review and issue comments on open GitHub PRs via CLI
+- `dotagent-openai-gh-fix-ci` [openai]: Debug and fix failing GitHub Actions PR checks using log inspection
+- `dotagent-openai-imagegen` [openai]: Generate and edit images using OpenAI's Image API for projects
+- `dotagent-openai-jupyter-notebook` [openai]: Create clean, reproducible Jupyter notebooks for experiments and tutorials
+- `dotagent-openai-linear` [openai]: Manage issues, projects, and team workflows in Linear
+- `dotagent-openai-netlify-deploy` [openai]: Automate Netlify deployments with CLI auth, linking, and environment support
+- `dotagent-openai-notion-knowledge-capture` [openai]: Convert conversations into structured, searchable Notion wiki entries
+- `dotagent-openai-notion-meeting-intelligence` [openai]: Prep meetings by pulling Notion context and tailoring agendas
+- `dotagent-openai-notion-research-documentation` [openai]: Research Notion content and synthesize findings into structured briefs
+- `dotagent-openai-notion-spec-to-implementation` [openai]: Convert Notion specs into linked implementation plans and tasks
+- `dotagent-openai-openai-docs` [openai]: Provide authoritative guidance from OpenAI developer documentation
+- `dotagent-openai-pdf` [openai]: Read, create, and review PDFs with layout and visual formatting integrity
+- `dotagent-openai-playwright` [openai]: Automate real browser interactions for navigation, forms, and scraping
+- `dotagent-openai-playwright-interactive` [openai]: Persistent browser and Electron interaction via js_repl for iterative UI debugging
+- `dotagent-openai-render-deploy` [openai]: Deploy applications to Render's cloud platform using Git-backed services
+- `dotagent-openai-screenshot` [openai]: Capture desktop, app windows, or pixel regions across OS platforms
+- `dotagent-openai-security-best-practices` [openai]: Review code for language-specific security vulnerabilities
+- `dotagent-openai-security-ownership-map` [openai]: Map people-to-file ownership, compute bus factor, and identify risks
+- `dotagent-openai-security-threat-model` [openai]: Generate repo-specific threat models identifying trust boundaries
+- `dotagent-openai-sentry` [openai]: Inspect Sentry issues, summarize production errors, and pull health data
+- `dotagent-openai-speech` [openai]: Generate spoken audio from text using OpenAI's API with built-in voices
+- `dotagent-openai-transcribe` [openai]: Transcribe audio files to text with optional speaker diarization
+- `dotagent-openai-vercel-deploy` [openai]: Deploy applications and websites to Vercel with preview or production options
+- `dotagent-openai-winui-app` [openai]: Bootstrap and develop modern WinUI 3 desktop apps with C# and Windows App SDK
+- `dotagent-openai-yeet` [openai]: Stage, commit, push code, and open a GitHub pull request via CLI
+- `dotagent-veniceai-venice-api-keys` [veniceai]: API key CRUD, rate limits, and Web3 keys
+- `dotagent-veniceai-venice-api-overview` [veniceai]: API basics, auth modes, pricing, and versioning
+- `dotagent-veniceai-venice-audio-music` [veniceai]: Music generation queueing, retrieval, and completion endpoints
+- `dotagent-veniceai-venice-audio-speech` [veniceai]: Text-to-speech models, voices, formats, and streaming
+- `dotagent-veniceai-venice-audio-transcription` [veniceai]: Audio transcription models and speech-to-text options
+- `dotagent-veniceai-venice-augment` [veniceai]: Search, scraping, and text parsing endpoints
+- `dotagent-veniceai-venice-auth` [veniceai]: API keys and wallet-based Venice authentication
+- `dotagent-veniceai-venice-billing` [veniceai]: Balance, usage, and billing analytics endpoints
+- `dotagent-veniceai-venice-characters` [veniceai]: Character endpoints and `character_slug` usage
+- `dotagent-veniceai-venice-chat` [veniceai]: Chat completions, multimodal inputs, tools, and streaming
+- `dotagent-veniceai-venice-crypto-rpc` [veniceai]: JSON-RPC proxying for supported crypto networks
+- `dotagent-veniceai-venice-embeddings` [veniceai]: Embeddings models, dimensions, and encoding formats
+- `dotagent-veniceai-venice-errors` [veniceai]: Error handling, retries, and API status codes
+- `dotagent-veniceai-venice-image-edit` [veniceai]: Image edits, upscaling, and background removal
+- `dotagent-veniceai-venice-image-generate` [veniceai]: Image generation endpoints and available styles
+- `dotagent-veniceai-venice-models` [veniceai]: Model catalog, traits, and compatibility mappings
+- `dotagent-veniceai-venice-responses` [veniceai]: OpenAI-compatible Responses API for Venice
+- `dotagent-veniceai-venice-video` [veniceai]: Video generation and transcription workflows
+- `dotagent-veniceai-venice-x402` [veniceai]: Wallet credits and x402 payments on Base
+
+## Game Development
+
+- `dotagent-game-studios-adopt` [game-studios]: Brownfield onboarding — audits existing project artifacts for template format compliance (not…
+- `dotagent-game-studios-architecture-decision` [game-studios]: Creates an Architecture Decision Record (ADR) documenting a significant technical decision…
+- `dotagent-game-studios-architecture-review` [game-studios]: Validates completeness and consistency of the project architecture against all GDDs. Builds a…
+- `dotagent-game-studios-art-bible` [game-studios]: Guided, section-by-section Art Bible authoring. Creates the visual identity specification that…
+- `dotagent-game-studios-asset-audit` [game-studios]: Audits game assets for compliance with naming conventions, file size budgets, format…
+- `dotagent-game-studios-asset-spec` [game-studios]: Generate per-asset visual specifications and AI generation prompts from GDDs, level docs, or…
+- `dotagent-game-studios-balance-check` [game-studios]: Analyzes game balance data files, formulas, and configuration to identify outliers, broken…
+- `dotagent-game-studios-brainstorm` [game-studios]: Guided game concept ideation — from zero idea to a structured game concept document. Uses…
+- `dotagent-game-studios-bug-report` [game-studios]: Creates a structured bug report from a description, or analyzes code to identify potential…
+- `dotagent-game-studios-bug-triage` [game-studios]: Read all open bugs in production/qa/bugs/, re-evaluate priority vs. severity, assign to…
+- `dotagent-game-studios-changelog` [game-studios]: Auto-generates a changelog from git commits, sprint data, and design documents. Produces both…
+- `dotagent-game-studios-code-review` [game-studios]: Performs an architectural and quality code review on a specified file or set of files. Checks…
+- `dotagent-game-studios-consistency-check` [game-studios]: Scan all GDDs against the entity registry to detect cross-document inconsistencies: same…
+- `dotagent-game-studios-content-audit` [game-studios]: Audit GDD-specified content counts against implemented content. Identifies what's planned vs…
+- `dotagent-game-studios-create-architecture` [game-studios]: Guided, section-by-section authoring of the master architecture document for the game. Reads…
+- `dotagent-game-studios-create-control-manifest` [game-studios]: After architecture is complete, produces a flat actionable rules sheet for programmers — what…
+- `dotagent-game-studios-create-epics` [game-studios]: Translate approved GDDs + architecture into epics — one epic per architectural module. Defines…
+- `dotagent-game-studios-create-stories` [game-studios]: Break a single epic into implementable story files. Reads the epic, its GDD, governing ADRs…
+- `dotagent-game-studios-day-one-patch` [game-studios]: Prepare a day-one patch for a game launch. Scopes, prioritises, implements, and QA-gates a…
+- `dotagent-game-studios-design-review` [game-studios]: Reviews a game design document for completeness, internal consistency, implementability, and…
+- `dotagent-game-studios-design-system` [game-studios]: Guided, section-by-section GDD authoring for a single game system. Gathers context from…
+- `dotagent-game-studios-dev-story` [game-studios]: Read a story file and implement it. Loads the full context (story, GDD requirement, ADR…
+- `dotagent-game-studios-estimate` [game-studios]: Estimates task effort by analyzing complexity, dependencies, historical velocity, and risk…
+- `dotagent-game-studios-gate-check` [game-studios]: Validate readiness to advance between development phases. Produces a PASS/CONCERNS/FAIL…
+- `dotagent-game-studios-help` [game-studios]: Analyzes what is done and the users query and offers advice on what to do next. Use if user…
+- `dotagent-game-studios-hotfix` [game-studios]: Emergency fix workflow that bypasses normal sprint processes with a full audit trail. Creates…
+- `dotagent-game-studios-launch-checklist` [game-studios]: Complete launch readiness validation covering every department: code, content, store…
+- `dotagent-game-studios-localize` [game-studios]: Full localization pipeline: scan for hardcoded strings, extract and manage string tables…
+- `dotagent-game-studios-map-systems` [game-studios]: Decompose a game concept into individual systems, map dependencies, prioritize design order…
+- `dotagent-game-studios-milestone-review` [game-studios]: Generates a comprehensive milestone progress review including feature completeness, quality…
+- `dotagent-game-studios-onboard` [game-studios]: Generates a contextual onboarding document for a new contributor or agent joining the project…
+- `dotagent-game-studios-patch-notes` [game-studios]: Generate player-facing patch notes from git history, sprint data, and internal changelogs…
+- `dotagent-game-studios-perf-profile` [game-studios]: Structured performance profiling workflow. Identifies bottlenecks, measures against budgets…
+- `dotagent-game-studios-playtest-report` [game-studios]: Generates a structured playtest report template or analyzes existing playtest notes into a…
+- `dotagent-game-studios-project-stage-detect` [game-studios]: Automatically analyze project state, detect stage, identify gaps, and recommend next steps…
+- `dotagent-game-studios-propagate-design-change` [game-studios]: When a GDD is revised, scans all ADRs and the traceability index to identify which…
+- `dotagent-game-studios-prototype` [game-studios]: Concept prototype — validate the core idea is worth designing before writing GDDs. Run right…
+- `dotagent-game-studios-qa-plan` [game-studios]: Generate a QA test plan for a sprint or feature. Reads GDDs and story files, classifies…
+- `dotagent-game-studios-quick-design` [game-studios]: Lightweight design spec for small changes — tuning adjustments, minor mechanics, balance…
+- `dotagent-game-studios-regression-suite` [game-studios]: Map test coverage to GDD critical paths, identify fixed bugs without regression tests, flag…
+- `dotagent-game-studios-release-checklist` [game-studios]: Generates a comprehensive pre-release validation checklist covering build verification…
+- `dotagent-game-studios-retrospective` [game-studios]: Generates a sprint or milestone retrospective by analyzing completed work, velocity, blockers…
+- `dotagent-game-studios-reverse-document` [game-studios]: Generate design or architecture documents from existing implementation. Works backwards from…
+- `dotagent-game-studios-review-all-gdds` [game-studios]: Holistic cross-GDD consistency and game design review. Reads all system GDDs simultaneously…
+- `dotagent-game-studios-scope-check` [game-studios]: Analyze a feature or sprint for scope creep by comparing current scope against the original…
+- `dotagent-game-studios-security-audit` [game-studios]: Audit the game for security vulnerabilities: save tampering, cheat vectors, network exploits…
+- `dotagent-game-studios-setup-engine` [game-studios]: Configure the project's game engine and version. Pins the engine in CLAUDE.md, detects…
+- `dotagent-game-studios-skill-improve` [game-studios]: Improve a skill using a test-fix-retest loop. Runs static checks, proposes targeted fixes…
+- `dotagent-game-studios-skill-test` [game-studios]: Validate skill files for structural compliance and behavioral correctness. Three modes: static…
+- `dotagent-game-studios-smoke-check` [game-studios]: Run the critical path smoke test gate before QA hand-off. Executes the automated test suite…
+- `dotagent-game-studios-soak-test` [game-studios]: Generate a soak test protocol for extended play sessions. Defines what to observe, measure…
+- `dotagent-game-studios-sprint-plan` [game-studios]: Generates a new sprint plan or updates an existing one based on the current milestone…
+- `dotagent-game-studios-sprint-status` [game-studios]: Fast sprint status check. Reads the current sprint plan, scans story files for status, and…
+- `dotagent-game-studios-start` [game-studios]: First-time onboarding — asks where you are, then guides you to the right workflow. No…
+- `dotagent-game-studios-story-done` [game-studios]: End-of-story completion review. Reads the story file, verifies each acceptance criterion…
+- `dotagent-game-studios-story-readiness` [game-studios]: Validate that a story file is implementation-ready. Checks for embedded GDD requirements, ADR…
+- `dotagent-game-studios-team-audio` [game-studios]: Orchestrate audio team: audio-director + sound-designer + technical-artist +…
+- `dotagent-game-studios-team-combat` [game-studios]: Orchestrate the combat team: coordinates game-designer, gameplay-programmer, ai-programmer…
+- `dotagent-game-studios-team-level` [game-studios]: Orchestrate level design team: level-designer + narrative-director + world-builder +…
+- `dotagent-game-studios-team-live-ops` [game-studios]: Orchestrate the live-ops team for post-launch content planning: coordinates live-ops-designer…
+- `dotagent-game-studios-team-narrative` [game-studios]: Orchestrate the narrative team: coordinates narrative-director, writer, world-builder, and…
+- `dotagent-game-studios-team-polish` [game-studios]: Orchestrate the polish team: coordinates performance-analyst, technical-artist…
+- `dotagent-game-studios-team-qa` [game-studios]: Orchestrate the QA team through a full testing cycle. Coordinates qa-lead (strategy + test…
+- `dotagent-game-studios-team-release` [game-studios]: Orchestrate the release team: coordinates release-manager, qa-lead, devops-engineer, and…
+- `dotagent-game-studios-team-ui` [game-studios]: Orchestrate the UI team through the full UX pipeline: from UX spec authoring through visual…
+- `dotagent-game-studios-tech-debt` [game-studios]: Track, categorize, and prioritize technical debt across the codebase. Scans for debt…
+- `dotagent-game-studios-test-evidence-review` [game-studios]: Quality review of test files and manual evidence documents. Goes beyond existence checks —…
+- `dotagent-game-studios-test-flakiness` [game-studios]: Detect non-deterministic (flaky) tests by reading CI run logs or test result history…
+- `dotagent-game-studios-test-helpers` [game-studios]: Generate engine-specific test helper libraries for the project's test suite. Reads existing…
+- `dotagent-game-studios-test-setup` [game-studios]: Scaffold the test framework and CI/CD pipeline for the project's engine. Creates the tests/…
+- `dotagent-game-studios-ux-design` [game-studios]: Guided, section-by-section UX spec authoring for a screen, flow, or HUD. Reads game concept…
+- `dotagent-game-studios-ux-review` [game-studios]: Validates a UX spec, HUD design, or interaction pattern library for completeness…
+- `dotagent-game-studios-vertical-slice` [game-studios]: Pre-Production validation — build a production-quality end-to-end build to confirm the full…
+
+## Testing & QA
+
+- `dotagent-browserbase-browser` [browserbase]: Automate web browser interactions through natural language CLI commands
+- `dotagent-browserbase-cookie-sync` [browserbase]: Export cookies from local Chrome into a Browserbase persistent context
+- `dotagent-browserbase-fetch` [browserbase]: Fetch HTML, JSON, headers, and status codes through the Browserbase API
+- `dotagent-browserbase-functions` [browserbase]: Deploy browser automation scripts as serverless cloud functions
+- `dotagent-browserbase-search` [browserbase]: Search the web via the Browserbase API with structured results
+- `dotagent-browserbase-ui-test` [browserbase]: Run adversarial UI tests by analyzing git diffs in a real browser
+- `dotagent-cypress-io-cypress-author` [cypress-io]: Creates, updates, and fixes Cypress E2E and component tests.
+- `dotagent-cypress-io-cypress-docs` [cypress-io]: Search and extract Cypress information from official documentation.
+- `dotagent-cypress-io-cypress-explain` [cypress-io]: Explains Cypress E2E and component tests, and answers questions about Cypress use and behavior.
+- `dotagent-mattpocock-code-review` [mattpocock]: Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes —…
+- `dotagent-mattpocock-diagnosing-bugs` [mattpocock]: Diagnosis loop for hard bugs and performance regressions. Use when the user says…
+- `dotagent-mattpocock-tdd` [mattpocock]: Test-driven development. Use when the user wants to build features or fix bugs test-first…
+- `dotagent-testmu-ai-api-skill` [testmu-ai]: Suite of API skills for designing, mocking, documenting, securing, and generating tests for…
+- `dotagent-testmu-ai-appium-skill` [testmu-ai]: Generate Appium mobile automation for Android and iOS in Java, Python, or JS
+- `dotagent-testmu-ai-behat-skill` [testmu-ai]: Generate Behat BDD tests for PHP with Gherkin and Mink
+- `dotagent-testmu-ai-behave-skill` [testmu-ai]: Generate Behave BDD tests for Python with Gherkin and step implementations
+- `dotagent-testmu-ai-capybara-skill` [testmu-ai]: Generate Capybara E2E tests in Ruby with RSpec integration
+- `dotagent-testmu-ai-cicd-pipeline-skill` [testmu-ai]: Generate CI/CD pipelines for tests on GitHub Actions, Jenkins, GitLab CI, and Azure DevOps
+- `dotagent-testmu-ai-codeception-skill` [testmu-ai]: Generate Codeception acceptance, functional, and unit tests in PHP
+- `dotagent-testmu-ai-cucumber-skill` [testmu-ai]: Generate Cucumber BDD tests with Gherkin and step definitions in Java, JS, or Ruby
+- `dotagent-testmu-ai-cypress-skill` [testmu-ai]: Generate Cypress E2E and component tests in JavaScript or TypeScript
+- `dotagent-testmu-ai-detox-skill` [testmu-ai]: Generate Detox gray-box E2E tests for React Native apps in JavaScript
+- `dotagent-testmu-ai-espresso-skill` [testmu-ai]: Generate Espresso UI tests for Android apps in Kotlin or Java
+- `dotagent-testmu-ai-flutter-testing-skill` [testmu-ai]: Generate Flutter widget, integration, and golden tests in Dart
+- `dotagent-testmu-ai-gauge-skill` [testmu-ai]: Generate Gauge specs in Markdown with steps in Java, Python, JS, or Ruby
+- `dotagent-testmu-ai-geb-skill` [testmu-ai]: Generate Geb browser automation in Groovy with Spock and page objects
+- `dotagent-testmu-ai-hyperexecute-skill` [testmu-ai]: Operate TestMu AI HyperExecute end-to-end: YAML, CLI runs, debugging, and CI wiring
+- `dotagent-testmu-ai-jasmine-skill` [testmu-ai]: Generate Jasmine BDD tests in JavaScript with spies and async support
+- `dotagent-testmu-ai-jest-skill` [testmu-ai]: Generate Jest unit and integration tests in JS/TS with mocking and snapshots
+- `dotagent-testmu-ai-junit-5-skill` [testmu-ai]: Generate JUnit 5 unit and integration tests in Java with Mockito
+- `dotagent-testmu-ai-karma-skill` [testmu-ai]: Generate Karma test-runner configs for browser-based JS testing
+- `dotagent-testmu-ai-laravel-dusk-skill` [testmu-ai]: Generate Laravel Dusk Chrome-based browser tests in PHP
+- `dotagent-testmu-ai-lettuce-skill` [testmu-ai]: Generate Lettuce BDD tests for Python (legacy; prefer Behave)
+- `dotagent-testmu-ai-mocha-skill` [testmu-ai]: Generate Mocha tests in JavaScript with Chai and Sinon
+- `dotagent-testmu-ai-mstest-skill` [testmu-ai]: Generate MSTest tests in C# for .NET
+- `dotagent-testmu-ai-nemojs-skill` [testmu-ai]: Generate Nemo.js Selenium-based tests for Node.js
+- `dotagent-testmu-ai-nightwatchjs-skill` [testmu-ai]: Generate NightwatchJS E2E tests in JavaScript with Selenium WebDriver
+- `dotagent-testmu-ai-nunit-skill` [testmu-ai]: Generate NUnit 3 tests in C# with the constraint model and Moq
+- `dotagent-testmu-ai-phpunit-skill` [testmu-ai]: Generate PHPUnit tests in PHP with data providers and mocking
+- `dotagent-testmu-ai-playwright-skill` [testmu-ai]: Generate Playwright E2E tests in TS, JS, Python, Java, or C#
+- `dotagent-testmu-ai-protractor-skill` [testmu-ai]: Generate Protractor E2E tests for Angular in JS/TS (deprecated; prefer Playwright/Cypress)
+- `dotagent-testmu-ai-puppeteer-skill` [testmu-ai]: Generate Puppeteer scripts for browser automation, scraping, and PDF generation
+- `dotagent-testmu-ai-pytest-skill` [testmu-ai]: Generate pytest tests in Python with fixtures, parametrize, and mocking
+- `dotagent-testmu-ai-reqnroll-skill` [testmu-ai]: Generate Reqnroll BDD tests for web and mobile in C#
+- `dotagent-testmu-ai-robot-framework-skill` [testmu-ai]: Generate Robot Framework keyword-driven tests in Python
+- `dotagent-testmu-ai-rspec-skill` [testmu-ai]: Generate RSpec tests in Ruby with matchers, hooks, and mocking
+- `dotagent-testmu-ai-selenide-skill` [testmu-ai]: Generate Selenide UI tests in Java with auto-waits and a fluent API
+- `dotagent-testmu-ai-selenium-skill` [testmu-ai]: Generate Selenium WebDriver tests in Java, Python, JS, C#, Ruby, or PHP
+- `dotagent-testmu-ai-serenity-bdd-skill` [testmu-ai]: Generate Serenity BDD tests in Java with the Screenplay pattern and reporting
+- `dotagent-testmu-ai-smartui-skill` [testmu-ai]: Generate SmartUI visual regression configs for screenshot comparison
+- `dotagent-testmu-ai-specflow-skill` [testmu-ai]: Generate SpecFlow BDD tests for C#/.NET with Gherkin and step bindings
+- `dotagent-testmu-ai-test-framework-migration-skill` [testmu-ai]: Migrate tests between Selenium, Playwright, Puppeteer, and Cypress
+- `dotagent-testmu-ai-testcafe-skill` [testmu-ai]: Generate TestCafe automation tests in JavaScript or TypeScript
+- `dotagent-testmu-ai-testng-skill` [testmu-ai]: Generate TestNG tests in Java with data providers and parallel execution
+- `dotagent-testmu-ai-testunit-skill` [testmu-ai]: Generate Test::Unit xUnit-style tests in Ruby
+- `dotagent-testmu-ai-unittest-skill` [testmu-ai]: Generate Python unittest tests with TestCase and setUp/tearDown
+- `dotagent-testmu-ai-vitest-skill` [testmu-ai]: Generate Vitest tests in JS/TS with a Jest-compatible API and ESM
+- `dotagent-testmu-ai-webdriverio-skill` [testmu-ai]: Generate WebdriverIO (WDIO) automation tests in JavaScript or TypeScript
+- `dotagent-testmu-ai-xcuitest-skill` [testmu-ai]: Generate XCUITest UI tests for iOS/iPadOS apps in Swift
+- `dotagent-testmu-ai-xunit-skill` [testmu-ai]: Generate xUnit.net tests in C# with Fact/Theory and FluentAssertions
+
+## Cloud & Infrastructure
+
+- `dotagent-cloudflare-agents-sdk` [cloudflare]: Build stateful AI agents with scheduling, RPC, and MCP servers
+- `dotagent-cloudflare-cloudflare` [cloudflare]: Comprehensive Cloudflare platform skill covering Workers, Pages, storage, AI, networking…
+- `dotagent-cloudflare-cloudflare-email-service` [cloudflare]: Send transactional email and route inbound mail with Cloudflare Email Sending and Email Routing
+- `dotagent-cloudflare-durable-objects` [cloudflare]: Stateful coordination with RPC, SQLite, and WebSockets
+- `dotagent-cloudflare-sandbox-sdk` [cloudflare]: Build sandboxed applications for secure, isolated code execution on Workers
+- `dotagent-cloudflare-web-perf` [cloudflare]: Audit Core Web Vitals and render-blocking resources
+- `dotagent-cloudflare-workers-best-practices` [cloudflare]: Review and author Workers code against production best practices and wrangler.jsonc conventions
+- `dotagent-cloudflare-wrangler` [cloudflare]: Deploy and manage Workers, KV, R2, D1, Vectorize, Queues, Workflows
+- `dotagent-firebase-firebase-ai-logic-basics` [firebase]: Call Gemini models from web and mobile apps via Firebase AI Logic
+- `dotagent-firebase-firebase-app-hosting-basics` [firebase]: Deploy and manage full-stack web apps (Next.js, Angular, etc.)
+- `dotagent-firebase-firebase-auth-basics` [firebase]: Set up Firebase Authentication with sign-in providers
+- `dotagent-firebase-firebase-basics` [firebase]: Handle Firebase CLI install, auth, and day-to-day workflow
+- `dotagent-firebase-firebase-data-connect-basics` [firebase]: Build Firebase Data Connect backends backed by Cloud SQL
+- `dotagent-firebase-firebase-hosting-basics` [firebase]: Deploy static sites, SPAs, and microservices to Firebase Hosting
+- `dotagent-firebase-firebase-security-rules-auditor` [firebase]: Audit Firestore security rules and flag risky patterns
+- `dotagent-google-cloud-agent-platform-skill-registry` [google]: Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for…
+- `dotagent-google-cloud-alloydb-basics` [google]: Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with…
+- `dotagent-google-cloud-bigquery-basics` [google]: Manages datasets, tables, and jobs in BigQuery, and integrates with BigQuery ML and Gemini for…
+- `dotagent-google-cloud-cloud-run-basics` [google]: Manages Cloud Run services, jobs, and worker pools.
+- `dotagent-google-cloud-cloud-sql-basics` [google]: This file generates or explains Cloud SQL resources.
+- `dotagent-google-cloud-firebase-basics` [google]: Use this skill whenever you are working on a project that uses Firebase products or services…
+- `dotagent-google-cloud-gemini-agents-api` [google]: Manages custom Agent resources on Gemini Enterprise Agent Platform.
+- `dotagent-google-cloud-gemini-api` [google]: Guides the usage of the Gemini API on Agent Platform with the Google Gen AI SDK.
+- `dotagent-google-cloud-gemini-interactions-api` [google]: Guides the usage of Gemini Interactions API on Gemini Enterprise Agent Platform.
+- `dotagent-google-cloud-gke-basics` [google]: Plan, create, and configure production-ready Google Kubernetes Engine (GKE) clusters using the…
+- `dotagent-google-cloud-google-cloud-networking-observability` [google]: Investigates Google Cloud networking issues by analyzing logs, metrics, and diagnostics.
+- `dotagent-google-cloud-google-cloud-recipe-auth` [google]: Provides expert guidance on authenticating and authorizing to Google Cloud services and APIs…
+- `dotagent-google-cloud-google-cloud-recipe-onboarding` [google]: Guidance for a developer's first steps on Google Cloud, covering account creation, billing…
+- `dotagent-google-cloud-google-cloud-waf-cost-optimization` [google]: Generates cost optimization guidance for Google Cloud workloads based on the Google Cloud…
+- `dotagent-google-cloud-google-cloud-waf-operational-excellence` [google]: Generates operations-focused guidance for Google Cloud workloads based on the design…
+- `dotagent-google-cloud-google-cloud-waf-performance-optimization` [google]: Generates performance-focused guidance for Google Cloud workloads based on the design…
+- `dotagent-google-cloud-google-cloud-waf-reliability` [google]: Generates reliability-focused guidance for Google Cloud workloads based on the design…
+- `dotagent-google-cloud-google-cloud-waf-security` [google]: Generates security-focused guidance for Google Cloud workloads based on the design principles…
+- `dotagent-google-cloud-google-cloud-waf-sustainability` [google]: Generates sustainability-focused guidance for Google Cloud workloads based on the design…
+- `dotagent-hashicorp-azure-verified-modules` [hashicorp]: Azure Verified Modules (AVM) certification standards for Terraform modules
+- `dotagent-hashicorp-new-terraform-provider` [hashicorp]: Scaffold a new Terraform provider project using the Plugin Framework
+- `dotagent-hashicorp-provider-actions` [hashicorp]: Implement Terraform Provider Actions using the Plugin Framework
+- `dotagent-hashicorp-provider-resources` [hashicorp]: Implement Terraform Provider resources and data sources using the Plugin Framework
+- `dotagent-hashicorp-provider-test-patterns` [hashicorp]: Acceptance test patterns for Terraform providers using terraform-plugin-testing
+- `dotagent-hashicorp-refactor-module` [hashicorp]: Transform monolithic Terraform configurations into reusable modules
+- `dotagent-hashicorp-run-acceptance-tests` [hashicorp]: Run acceptance tests for Terraform providers using Go's test runner
+- `dotagent-hashicorp-terraform-search-import` [hashicorp]: Discover existing cloud resources and bulk import them into Terraform state
+- `dotagent-hashicorp-terraform-stacks` [hashicorp]: Manage infrastructure across multiple environments, regions, and cloud accounts
+- `dotagent-hashicorp-terraform-style-guide` [hashicorp]: Generate Terraform HCL code following HashiCorp's official style conventions
+- `dotagent-hashicorp-terraform-test` [hashicorp]: Built-in testing framework for Terraform configurations with .tftest.hcl files
+- `dotagent-netlify-netlify-ai-gateway` [netlify]: Access AI models via unified gateway endpoint
+- `dotagent-netlify-netlify-blobs` [netlify]: Key-value object storage for files and data
+- `dotagent-netlify-netlify-caching` [netlify]: Configure CDN caching and cache purging
+- `dotagent-netlify-netlify-cli-and-deploy` [netlify]: CLI setup, local dev, and deployment workflows
+- `dotagent-netlify-netlify-config` [netlify]: Reference for netlify.toml site configuration
+- `dotagent-netlify-netlify-deploy` [netlify]: Automated deployment workflow for Netlify sites
+- `dotagent-netlify-netlify-edge-functions` [netlify]: Low-latency edge middleware and geolocation logic
+- `dotagent-netlify-netlify-forms` [netlify]: HTML form handling with spam filtering
+- `dotagent-netlify-netlify-frameworks` [netlify]: Deploy web frameworks with SSR support
+- `dotagent-netlify-netlify-functions` [netlify]: Build serverless API endpoints and background tasks
+- `dotagent-netlify-netlify-image-cdn` [netlify]: Optimize and transform images via CDN
+
+## Backend & APIs
+
+- `dotagent-apollographql-apollo-client` [apollographql]: Build React applications with Apollo Client 4
+- `dotagent-apollographql-apollo-connectors` [apollographql]: Integrate REST APIs into GraphQL supergraphs using Apollo Connectors
+- `dotagent-apollographql-apollo-federation` [apollographql]: Write Apollo Federation 2 subgraph schemas and compose them into a supergraph
+- `dotagent-apollographql-apollo-kotlin` [apollographql]: A GraphQL client for Android, JVM, and Kotlin Multiplatform projects
+- `dotagent-apollographql-apollo-mcp-server` [apollographql]: Connect AI agents to GraphQL APIs through the Model Context Protocol
+- `dotagent-apollographql-apollo-router` [apollographql]: Version-aware configuration generator for the Rust-based Apollo Router
+- `dotagent-apollographql-apollo-router-plugin-creator` [apollographql]: Write native Rust plugins for Apollo Router
+- `dotagent-apollographql-apollo-server` [apollographql]: Build GraphQL servers using Apollo Server 5
+- `dotagent-apollographql-graphql-operations` [apollographql]: Write GraphQL queries, mutations, and subscriptions following best practices
+- `dotagent-apollographql-graphql-schema` [apollographql]: Reference guide for designing clean, evolvable GraphQL schemas
+- `dotagent-apollographql-rover` [apollographql]: CLI tool for managing GraphQL schemas in Apollo GraphOS
+- `dotagent-apollographql-rust-best-practices` [apollographql]: Rust coding guidelines drawn from Apollo GraphQL's internal handbook
+- `dotagent-apollographql-skill-creator` [apollographql]: Create and structure Agent Skills focused on Apollo GraphQL
+- `dotagent-auth0-auth0-android` [auth0]: Add authentication to native Android apps using the Auth0 SDK
+- `dotagent-auth0-auth0-angular` [auth0]: Add authentication to Angular apps using @auth0/auth0-angular
+- `dotagent-auth0-auth0-aspnetcore-api` [auth0]: Add JWT access token validation to ASP.NET Core APIs
+- `dotagent-auth0-auth0-express` [auth0]: Add session-based authentication to Express.js apps
+- `dotagent-auth0-auth0-fastify` [auth0]: Add session-based authentication to Fastify web apps
+- `dotagent-auth0-auth0-fastify-api` [auth0]: Secure Fastify API endpoints with JWT Bearer token validation
+- `dotagent-auth0-auth0-mfa` [auth0]: Add Multi-Factor Authentication to Auth0-powered apps
+- `dotagent-auth0-auth0-migration` [auth0]: Migrate users and auth flows from other providers to Auth0
+- `dotagent-auth0-auth0-nextjs` [auth0]: Add authentication to Next.js apps
+- `dotagent-auth0-auth0-nuxt` [auth0]: Add Auth0 authentication to Nuxt 3/4 apps with encrypted cookie sessions
+- `dotagent-auth0-auth0-quickstart` [auth0]: Detect your framework and scaffold Auth0 integration automatically
+- `dotagent-auth0-auth0-react` [auth0]: Add authentication to React SPAs using @auth0/auth0-react
+- `dotagent-auth0-auth0-react-native` [auth0]: Add authentication to React Native and Expo mobile apps
+- `dotagent-auth0-auth0-vue` [auth0]: Add authentication to Vue.js apps
+- `dotagent-better-auth-best-practices` [better-auth]: Best practices for Better Auth integration
+- `dotagent-better-auth-create-auth` [better-auth]: Create authentication setup with Better Auth
+- `dotagent-better-auth-emailandpassword` [better-auth]: dotagent:better-auth:emailAndPassword — Email and password authentication with Better Auth
+- `dotagent-better-auth-organization` [better-auth]: Organization management with Better Auth
+- `dotagent-better-auth-twofactor` [better-auth]: dotagent:better-auth:twoFactor — Two-factor authentication with Better Auth
+- `dotagent-binance-crypto-market-rank` [binance]: Query crypto market rankings including trending tokens, smart money inflows, meme rankings…
+- `dotagent-binance-meme-rush` [binance]: Track real-time meme token lists from launchpads (Pump.fun, Four.meme) and AI-powered hot…
+- `dotagent-binance-query-address-info` [binance]: Retrieve all token holdings and portfolio positions for any wallet address on BSC, Base, or…
+- `dotagent-binance-query-token-audit` [binance]: Audit token security to detect scams, honeypots, and malicious contracts across BSC, Base…
+- `dotagent-binance-query-token-info` [binance]: Search tokens and fetch metadata, real-time market data, and K-Line candlestick charts by…
+- `dotagent-binance-trading-signal` [binance]: Monitor on-chain Smart Money buy/sell signals with price, max gain, and exit rate data on…
+- `dotagent-resend-agent-email-inbox` [resend]: AI agent email inbox management
+- `dotagent-resend-email-best-practices` [resend]: Email deliverability and design best practices
+- `dotagent-resend-react-email` [resend]: Build emails with React Email components
+- `dotagent-resend-resend` [resend]: Send and manage emails via the Resend API
+- `dotagent-resend-resend-cli` [resend]: Resend CLI commands and workflows
+- `dotagent-sanity-io-content-experimentation-best-practices` [sanity-io]: Content A/B testing and experimentation workflows
+- `dotagent-sanity-io-content-modeling-best-practices` [sanity-io]: Guidelines for designing scalable content models in Sanity
+- `dotagent-sanity-io-sanity-best-practices` [sanity-io]: Best practices for Sanity Studio, GROQ queries, and content workflows
+- `dotagent-sanity-io-seo-aeo-best-practices` [sanity-io]: SEO and answer engine optimization patterns for content sites
+- `dotagent-stripe-stripe-best-practices` [stripe]: Best practices for building Stripe integrations
+- `dotagent-stripe-upgrade-stripe` [stripe]: Upgrade Stripe SDK and API versions
+- `dotagent-trycourier-courier-skills` [trycourier]: Multi-channel notifications via email, SMS, push, and chat
+- `dotagent-typefully-typefully` [typefully]: Create, schedule, and publish social media content across X, LinkedIn, Threads, Bluesky, and…
+- `dotagent-zero-zero` [zero]: Discover and call external paid tools for Claude Code agents instead of stopping to ask the…
+- `dotagent-zero-zero-gemini` [zero]: Same Zero tool-discovery and payment layer packaged as a Gemini CLI extension
+
+## DevOps & Monitoring
+
+- `dotagent-coderabbitai-autofix` [coderabbitai]: Fetch unresolved CodeRabbit review comments from GitHub PRs and apply fixes
+- `dotagent-coderabbitai-code-review` [coderabbitai]: Run AI-powered code reviews through the CodeRabbit CLI
+- `dotagent-datadog-labs-dd-apm` [datadog-labs]: Query Datadog APM data directly from your editor
+- `dotagent-datadog-labs-dd-docs` [datadog-labs]: Look up Datadog documentation via the LLM-optimized docs index
+- `dotagent-datadog-labs-dd-logs` [datadog-labs]: Search, filter, and archive Datadog logs through pup CLI
+- `dotagent-datadog-labs-dd-monitors` [datadog-labs]: Manage Datadog monitors through the pup CLI
+- `dotagent-datadog-labs-dd-pup` [datadog-labs]: Rust-based CLI (pup) for talking to the Datadog API
+- `dotagent-getsentry-sentry-android-sdk` [getsentry]: Full Sentry SDK setup for Android (Kotlin and Java)
+- `dotagent-getsentry-sentry-browser-sdk` [getsentry]: Full Sentry SDK setup for browser JavaScript
+- `dotagent-getsentry-sentry-cloudflare-sdk` [getsentry]: Full Sentry SDK setup for Cloudflare Workers, Pages, Durable Objects, Queues, and Workflows
+- `dotagent-getsentry-sentry-cocoa-sdk` [getsentry]: Full Sentry SDK setup for Apple platforms (iOS, macOS, tvOS, watchOS, visionOS)
+- `dotagent-getsentry-sentry-code-review` [getsentry]: Review code changes using Sentry issue and trace context
+- `dotagent-getsentry-sentry-create-alert` [getsentry]: Create Sentry alerts with email, Slack, PagerDuty, Discord, and more
+- `dotagent-getsentry-sentry-dotnet-sdk` [getsentry]: Full Sentry SDK setup for .NET (ASP.NET Core, MAUI, WPF, WinForms, Blazor, Azure Functions)
+- `dotagent-getsentry-sentry-elixir-sdk` [getsentry]: Full Sentry SDK setup for Elixir, Phoenix, Plug, LiveView, Oban, and Quantum
+- `dotagent-getsentry-sentry-feature-setup` [getsentry]: Configure advanced Sentry features: AI monitoring, OTel pipelines, and alerts
+- `dotagent-getsentry-sentry-fix-issues` [getsentry]: Find and fix Sentry issues with stack trace, breadcrumb, and trace context via MCP
+- `dotagent-getsentry-sentry-flutter-sdk` [getsentry]: Full Sentry SDK setup for Flutter and Dart across all platforms
+- `dotagent-getsentry-sentry-go-sdk` [getsentry]: Full Sentry SDK setup for Go (net/http, Gin, Echo, Fiber, FastHTTP, Iris, Negroni)
+- `dotagent-getsentry-sentry-nestjs-sdk` [getsentry]: Full Sentry SDK setup for NestJS with Express or Fastify, GraphQL, microservices
+- `dotagent-getsentry-sentry-nextjs-sdk` [getsentry]: Full Sentry SDK setup for Next.js 13+ (App Router and Pages Router)
+- `dotagent-getsentry-sentry-node-sdk` [getsentry]: Full Sentry SDK setup for Node.js, Bun, and Deno
+- `dotagent-getsentry-sentry-otel-exporter-setup` [getsentry]: Configure the OpenTelemetry Collector with Sentry Exporter
+- `dotagent-getsentry-sentry-php-sdk` [getsentry]: Full Sentry SDK setup for PHP, Laravel, and Symfony
+- `dotagent-getsentry-sentry-pr-code-review` [getsentry]: Review PR comments from Seer Bug Prediction and Sentry feedback
+- `dotagent-getsentry-sentry-python-sdk` [getsentry]: Full Sentry SDK setup for Python (Django, Flask, FastAPI, Celery, Starlette, AIOHTTP, Tornado)
+- `dotagent-getsentry-sentry-react-native-sdk` [getsentry]: Full Sentry SDK setup for React Native and Expo
+- `dotagent-getsentry-sentry-react-sdk` [getsentry]: Full Sentry SDK setup for React (React Router v5-v7, TanStack Router, Redux, Vite, webpack)
+- `dotagent-getsentry-sentry-ruby-sdk` [getsentry]: Full Sentry SDK setup for Ruby (Rails, Sinatra, Rack, Sidekiq, Resque)
+- `dotagent-getsentry-sentry-sdk-setup` [getsentry]: Set up Sentry in any language or framework — detects platform and routes to the right SDK
+- `dotagent-getsentry-sentry-sdk-skill-creator` [getsentry]: Create a new Sentry SDK skill bundle for a platform
+- `dotagent-getsentry-sentry-sdk-upgrade` [getsentry]: Upgrade the Sentry JavaScript SDK across major versions
+- `dotagent-getsentry-sentry-setup-ai-monitoring` [getsentry]: Instrument OpenAI, Anthropic, Vercel AI, LangChain, Google GenAI, and Pydantic AI
+- `dotagent-getsentry-sentry-svelte-sdk` [getsentry]: Full Sentry SDK setup for Svelte and SvelteKit
+- `dotagent-getsentry-sentry-workflow` [getsentry]: End-to-end Sentry workflow: fix production issues and review code with Sentry context
+
+## Productivity & Collaboration
+
+- `dotagent-googleworkspace-gws-admin-reports` [googleworkspace]: Audit logs and usage reports for Workspace
+- `dotagent-googleworkspace-gws-calendar` [googleworkspace]: Manage Google Calendar calendars and events
+- `dotagent-googleworkspace-gws-chat` [googleworkspace]: Manage Google Chat spaces and messages
+- `dotagent-googleworkspace-gws-classroom` [googleworkspace]: Manage Google Classroom classes, rosters, and coursework
+- `dotagent-googleworkspace-gws-docs` [googleworkspace]: Read and write Google Docs documents
+- `dotagent-googleworkspace-gws-drive` [googleworkspace]: Manage Google Drive files, folders, and shared drives
+- `dotagent-googleworkspace-gws-events` [googleworkspace]: Subscribe to Google Workspace events
+- `dotagent-googleworkspace-gws-forms` [googleworkspace]: Read and write Google Forms
+- `dotagent-googleworkspace-gws-gmail` [googleworkspace]: Send, read, and manage Gmail email
+- `dotagent-googleworkspace-gws-keep` [googleworkspace]: Manage Google Keep notes
+- `dotagent-googleworkspace-gws-modelarmor` [googleworkspace]: Filter user-generated content for safety
+- `dotagent-googleworkspace-gws-people` [googleworkspace]: Manage Google People contacts and profiles
+- `dotagent-googleworkspace-gws-shared` [googleworkspace]: Shared authentication, global flags, and output formatting
+- `dotagent-googleworkspace-gws-sheets` [googleworkspace]: Read and write Google Sheets spreadsheets
+- `dotagent-googleworkspace-gws-slides` [googleworkspace]: Read and write Google Slides presentations
+- `dotagent-googleworkspace-gws-tasks` [googleworkspace]: Manage Google Tasks task lists and tasks
+- `dotagent-googleworkspace-gws-workflow` [googleworkspace]: Cross-service Google Workspace productivity workflows
+- `dotagent-makenotion-knowledge-capture` [makenotion]: Transform conversations into structured Notion documentation pages with proper organization…
+- `dotagent-makenotion-meeting-intelligence` [makenotion]: Prepare meeting materials by gathering Notion context and creating pre-reads and agendas
+- `dotagent-makenotion-research-documentation` [makenotion]: Search Notion workspace, synthesize findings, and create comprehensive research reports
+- `dotagent-makenotion-spec-to-implementation` [makenotion]: Turn product/tech specs into concrete Notion tasks with acceptance criteria and progress…
+- `dotagent-mattpocock-grill-me` [mattpocock]: A relentless interview to sharpen a plan or design.
+- `dotagent-mattpocock-grill-with-docs` [mattpocock]: A relentless interview to sharpen a plan or design, which also creates docs (ADR's and…
+- `dotagent-mattpocock-grilling` [mattpocock]: Grill the user relentlessly about a plan or design. Use when the user wants to stress-test a…
+- `dotagent-mattpocock-handoff` [mattpocock]: Compact the current conversation into a handoff document for another agent to pick up.
+- `dotagent-mattpocock-research` [mattpocock]: Investigate a question against high-trust primary sources and capture the findings as a…
+- `dotagent-mattpocock-setup-matt-pocock-skills` [mattpocock]: Configure this repo for the engineering skills — set up its issue tracker, triage label…
+- `dotagent-mattpocock-teach` [mattpocock]: Teach the user a new skill or concept, within this workspace.
+- `dotagent-mattpocock-to-spec` [mattpocock]: Turn the current conversation into a spec and publish it to the project issue tracker — no…
+- `dotagent-mattpocock-to-tickets` [mattpocock]: Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each…
+- `dotagent-mattpocock-triage` [mattpocock]: Move issues and external PRs through a state machine of triage roles — categorise, verify…
+- `dotagent-mattpocock-wayfinder` [mattpocock]: Plan a huge chunk of work — more than one agent session can hold — as a shared map of…
+
+## Frontend & UI
+
+- `dotagent-addyosmani-accessibility` [addyosmani]: WCAG compliance, screen reader support, and keyboard navigation
+- `dotagent-addyosmani-best-practices` [addyosmani]: Security, modern web APIs, and code quality patterns
+- `dotagent-addyosmani-core-web-vitals` [addyosmani]: LCP, INP, and CLS-specific optimizations
+- `dotagent-addyosmani-performance` [addyosmani]: Loading speed, runtime efficiency, and resource optimization
+- `dotagent-addyosmani-seo` [addyosmani]: Search engine optimization, crawlability, and structured data
+- `dotagent-addyosmani-web-quality-audit` [addyosmani]: Comprehensive quality review across performance, accessibility, SEO, and best practices…
+- `dotagent-angular-angular-developer` [angular]: Generate Angular code and architectural guidance for components, services, reactivity
+- `dotagent-angular-angular-new-app` [angular]: Create new Angular apps using CLI with modern best practices
+- `dotagent-callstackincubator-github` [callstackincubator]: GitHub workflow patterns for PRs, code review, branching
+- `dotagent-callstackincubator-react-native-best-practices` [callstackincubator]: Performance optimization for React Native apps from Callstack
+- `dotagent-callstackincubator-upgrading-react-native` [callstackincubator]: React Native upgrade workflow: templates, dependencies, and common pitfalls
+- `dotagent-figma-figma-create-new-file` [figma]: Create a new blank Figma Design or FigJam file
+- `dotagent-figma-figma-generate-design` [figma]: Build or update screens in Figma from code or description using design system components
+- `dotagent-figma-figma-generate-library` [figma]: Build or update a design system library in Figma from a codebase
+- `dotagent-figma-figma-use` [figma]: Run Figma Plugin API scripts for canvas writes, inspections, variables, and design-system work
+- `dotagent-greensock-gsap-core` [greensock]: Core API with gsap.to(), from(), fromTo(), easing, duration, stagger, and defaults
+- `dotagent-greensock-gsap-frameworks` [greensock]: Vue, Svelte, and other frameworks with lifecycle, scoping, and cleanup patterns
+- `dotagent-greensock-gsap-performance` [greensock]: Performance tips for transforms, will-change, batching, and ScrollTrigger optimization
+- `dotagent-greensock-gsap-plugins` [greensock]: Plugins including ScrollToPlugin, Flip, Draggable, SplitText, SVG, and physics
+- `dotagent-greensock-gsap-react` [greensock]: React integration with useGSAP hook, refs, gsap.context(), cleanup, and SSR
+- `dotagent-greensock-gsap-scrolltrigger` [greensock]: ScrollTrigger for scroll-linked animations, pinning, scrub, and refresh handling
+- `dotagent-greensock-gsap-timeline` [greensock]: Timelines with sequencing, position parameter, labels, nesting, and playback control
+- `dotagent-greensock-gsap-utils` [greensock]: Utility functions like clamp, mapRange, interpolate, snap, selector, and wrap
+- `dotagent-nutlope-hallmark` [nutlope]: Anti-AI-slop design skill for greenfield pages, audits, redesigns, and design extraction from…
+- `dotagent-qingyuna-answer-me-with-html` [qingyuna]: >-
+
+## Databases & Data
+
+- `dotagent-clickhouse-chdb-datastore` [clickhouse]: Drop-in pandas replacement with ClickHouse performance across 16+ data sources
+- `dotagent-clickhouse-chdb-sql` [clickhouse]: In-process ClickHouse SQL engine for Python — query files, databases, and cloud storage…
+- `dotagent-clickhouse-clickhouse-architecture-advisor` [clickhouse]: Design ClickHouse architectures and translate best practices into workload-specific decisions
+- `dotagent-clickhouse-clickhousectl-cloud-deploy` [clickhouse]: Deploy to ClickHouse Cloud and migrate from local setups with clickhousectl
+- `dotagent-clickhouse-clickhousectl-local-dev` [clickhouse]: Spin up a local ClickHouse development environment from zero with clickhousectl
+- `dotagent-duckdb-attach-db` [duckdb]: Attach a DuckDB database file for interactive querying with automatic schema exploration
+- `dotagent-duckdb-duckdb-docs` [duckdb]: Search DuckDB and DuckLake documentation using full-text search over HTTPS
+- `dotagent-duckdb-install-duckdb` [duckdb]: Install or update DuckDB CLI and extensions with version management
+- `dotagent-duckdb-query` [duckdb]: Run SQL queries against attached databases or ad-hoc against files using Friendly SQL dialect
+- `dotagent-duckdb-read-file` [duckdb]: Read any data file (CSV, JSON, Parquet, Avro, Excel, spatial) locally or from remote storage
+- `dotagent-duckdb-read-memories` [duckdb]: Search past Claude Code session logs to recover context from previous conversations
+- `dotagent-mongodb-mongodb-connection` [mongodb]: Optimize MongoDB client connection pools, timeouts, and serverless patterns
+- `dotagent-mongodb-mongodb-mcp-setup` [mongodb]: Set up the MongoDB MCP server with authentication and connection configuration
+- `dotagent-mongodb-mongodb-natural-language-querying` [mongodb]: Translate natural language into MongoDB queries and aggregation pipelines
+- `dotagent-mongodb-mongodb-query-optimizer` [mongodb]: Analyze and optimize query performance using Atlas Performance Advisor
+- `dotagent-mongodb-mongodb-schema-design` [mongodb]: Design efficient document schemas with validation and indexing patterns
+- `dotagent-mongodb-mongodb-search-and-ai` [mongodb]: Implement Atlas Search and AI-powered recommendations with vector search
+- `dotagent-neondatabase-claimable-postgres` [neondatabase]: Claimable Postgres database provisioning with Neon
+- `dotagent-neondatabase-neon-postgres` [neondatabase]: Best practices for Neon Serverless Postgres
+- `dotagent-neondatabase-neon-postgres-egress-optimizer` [neondatabase]: Optimize Neon Postgres egress and data transfer
+- `dotagent-tinybirdco-tinybird-best-practices` [tinybirdco]: Tinybird project guidelines for datasources, pipes, endpoints, and SQL
+- `dotagent-tinybirdco-tinybird-cli-guidelines` [tinybirdco]: Tinybird CLI usage guidelines and commands
+- `dotagent-tinybirdco-tinybird-python-sdk-guidelines` [tinybirdco]: Tinybird Python SDK usage guidelines
+- `dotagent-tinybirdco-tinybird-typescript-sdk-guidelines` [tinybirdco]: Tinybird TypeScript SDK usage guidelines
+
+## Security
+
+- `dotagent-cloudflare-security-audit` [cloudflare]: Security guidance and vulnerability review for codebases, APIs, services, CLI tools…
+- `dotagent-trailofbits-ask-questions-if-underspecified` [trailofbits]: Prompt for clarification on ambiguous requirements
+- `dotagent-trailofbits-audit-context-building` [trailofbits]: Deep architectural context via ultra-granular code analysis
+- `dotagent-trailofbits-building-secure-contracts` [trailofbits]: Smart contract security toolkit with vulnerability scanners for 6 blockchains
+- `dotagent-trailofbits-burpsuite-project-parser` [trailofbits]: Search and extract data from Burp Suite project files
+- `dotagent-trailofbits-claude-in-chrome-troubleshooting` [trailofbits]: Diagnose and fix Claude in Chrome MCP extension connectivity issues
+- `dotagent-trailofbits-constant-time-analysis` [trailofbits]: Detect compiler-induced timing side-channels in crypto code
+- `dotagent-trailofbits-culture-index` [trailofbits]: Index and search culture documentation
+- `dotagent-trailofbits-differential-review` [trailofbits]: Security-focused diff review with git history analysis
+- `dotagent-trailofbits-dwarf-expert` [trailofbits]: DWARF debugging format expertise
+- `dotagent-trailofbits-entry-point-analyzer` [trailofbits]: Identify state-changing entry points in smart contracts
+- `dotagent-trailofbits-firebase-apk-scanner` [trailofbits]: Scan Android APKs for Firebase misconfigurations and security vulnerabilities
+- `dotagent-trailofbits-insecure-defaults` [trailofbits]: Detect insecure default configurations like hardcoded secrets, default credentials, and weak…
+- `dotagent-trailofbits-modern-python` [trailofbits]: Modern Python tooling with uv, ruff, ty, and pytest best practices
+- `dotagent-trailofbits-property-based-testing` [trailofbits]: Property-based testing for multiple languages and smart contracts
+- `dotagent-trailofbits-semgrep-rule-creator` [trailofbits]: Create and refine Semgrep rules for vulnerability detection
+- `dotagent-trailofbits-semgrep-rule-variant-creator` [trailofbits]: Port existing Semgrep rules to new target languages with test-driven validation
+- `dotagent-trailofbits-sharp-edges` [trailofbits]: Identify error-prone APIs and dangerous configurations
+- `dotagent-trailofbits-spec-to-code-compliance` [trailofbits]: Specification-to-code compliance checker for blockchain audits
+- `dotagent-trailofbits-static-analysis` [trailofbits]: Static analysis toolkit with CodeQL, Semgrep, and SARIF
+- `dotagent-trailofbits-testing-handbook-skills` [trailofbits]: Testing Handbook skills: fuzzers, static analysis, sanitizers
+- `dotagent-trailofbits-variant-analysis` [trailofbits]: Find similar vulnerabilities via pattern-based analysis
+
+## Documents & Content
+
+- `dotagent-anthropics-algorithmic-art` [anthropics]: Create generative art using p5.js with seeded randomness
+- `dotagent-anthropics-brand-guidelines` [anthropics]: Apply Anthropic's brand colors and typography to artifacts
+- `dotagent-anthropics-canvas-design` [anthropics]: Design visual art in PNG and PDF formats
+- `dotagent-anthropics-doc-coauthoring` [anthropics]: Collaborative document editing and co-authoring
+- `dotagent-anthropics-docx` [anthropics]: Create, edit, and analyze Word documents
+- `dotagent-anthropics-frontend-design` [anthropics]: Frontend design and UI/UX development tools
+- `dotagent-anthropics-internal-comms` [anthropics]: Write status reports, newsletters, and FAQs
+- `dotagent-anthropics-mcp-builder` [anthropics]: Create MCP servers to integrate external APIs and services
+- `dotagent-anthropics-pdf` [anthropics]: Extract text, create PDFs, and handle forms
+- `dotagent-anthropics-pptx` [anthropics]: Create, edit, and analyze PowerPoint presentations
+- `dotagent-anthropics-skill-creator` [anthropics]: Guide for creating skills that extend Claude's capabilities
+- `dotagent-anthropics-slack-gif-creator` [anthropics]: Create animated GIFs optimized for Slack size constraints
+- `dotagent-anthropics-template` [anthropics]: Basic template for creating new skills
+- `dotagent-anthropics-theme-factory` [anthropics]: Style artifacts with professional themes or generate custom themes
+- `dotagent-anthropics-web-artifacts-builder` [anthropics]: Build complex claude.ai HTML artifacts with React and Tailwind
+- `dotagent-anthropics-webapp-testing` [anthropics]: Test local web applications using Playwright
+- `dotagent-anthropics-xlsx` [anthropics]: Create, edit, and analyze Excel spreadsheets
+- `dotagent-fernandokaraka-remotion-motion-graphics` [fernandokaraka]: Build animated motion graphics as real video with Remotion (React-based programmatic video) —…
+- `dotagent-haidrrrry-remotion-motion-graphics` [haidrrrry]: Create and edit professional motion graphics videos with Remotion (React-based video). Use…
+- `dotagent-remotion-dev-remotion` [remotion-dev]: Programmatic video creation with React
+
+## Search & Web
+
+- `dotagent-brave-answers` [brave]: AI-generated answers grounded in live web search results
+- `dotagent-brave-bx` [brave]: CLI tool for web search built for AI agents
+- `dotagent-brave-images-search` [brave]: Search for images using the Brave Search API
+- `dotagent-brave-llm-context` [brave]: Return pre-extracted web content (text, tables, code) from Brave Search
+- `dotagent-brave-local-descriptions` [brave]: Fetch AI-generated text descriptions for points of interest
+- `dotagent-brave-local-pois` [brave]: Retrieve detailed local business and POI information
+- `dotagent-brave-news-search` [brave]: Search Brave's news index with article metadata
+- `dotagent-brave-spellcheck` [brave]: Check search queries for spelling errors and get corrections
+- `dotagent-brave-suggest` [brave]: Query autocomplete suggestions via the Brave Search API
+- `dotagent-brave-videos-search` [brave]: Search for videos across the web via the Brave Search API
+- `dotagent-brave-web-search` [brave]: Search the web via Brave's Search API with ranked results
+- `dotagent-firecrawl-firecrawl-build` [firecrawl]: Integrate Firecrawl into application code for web search, scraping, extraction, and browser…
+- `dotagent-firecrawl-firecrawl-build-interact` [firecrawl]: Multi-step Firecrawl browser flows: clicks, form fills, pagination, and auth-aware navigation
+- `dotagent-firecrawl-firecrawl-build-onboarding` [firecrawl]: Set up Firecrawl credentials and SDK in a project for the first integration
+- `dotagent-firecrawl-firecrawl-build-scrape` [firecrawl]: Integrate Firecrawl `/scrape` for single-page extraction from product code
+- `dotagent-firecrawl-firecrawl-build-search` [firecrawl]: Integrate Firecrawl `/search` for query-first discovery with optional content hydration
+
+## Mobile & Desktop
+
+- `dotagent-expo-expo-dev-client` [expo]: Build and distribute Expo dev clients locally or via TestFlight
+- `dotagent-expo-expo-tailwind-setup` [expo]: Set up Tailwind CSS v4 in Expo with NativeWind v5
+- `dotagent-wordpress-wordpress-router` [WordPress]: dotagent:WordPress:wordpress-router — Classifies WordPress repos and routes to the right workflow
+- `dotagent-wordpress-wp-abilities-api` [WordPress]: dotagent:WordPress:wp-abilities-api — Capability-based permissions and REST API authentication
+- `dotagent-wordpress-wp-block-development` [WordPress]: dotagent:WordPress:wp-block-development — Gutenberg blocks: block.json, attributes, rendering, deprecations
+- `dotagent-wordpress-wp-block-themes` [WordPress]: dotagent:WordPress:wp-block-themes — Block themes: theme.json, templates, patterns, style variations
+- `dotagent-wordpress-wp-interactivity-api` [WordPress]: dotagent:WordPress:wp-interactivity-api — Frontend interactivity with data-wp-* directives and stores
+- `dotagent-wordpress-wp-performance` [WordPress]: dotagent:WordPress:wp-performance — Profiling, caching, database optimization, Server-Timing
+- `dotagent-wordpress-wp-phpstan` [WordPress]: dotagent:WordPress:wp-phpstan — PHPStan static analysis for WordPress projects
+- `dotagent-wordpress-wp-playground` [WordPress]: dotagent:WordPress:wp-playground — WordPress Playground for instant local environments
+- `dotagent-wordpress-wp-plugin-development` [WordPress]: dotagent:WordPress:wp-plugin-development — Plugin architecture, hooks, settings API, security
+- `dotagent-wordpress-wp-project-triage` [WordPress]: dotagent:WordPress:wp-project-triage — Detects project type, tooling, and versions automatically
+- `dotagent-wordpress-wp-rest-api` [WordPress]: dotagent:WordPress:wp-rest-api — REST API routes/endpoints, schema, auth, and response shaping
+- `dotagent-wordpress-wp-wpcli-and-ops` [WordPress]: dotagent:WordPress:wp-wpcli-and-ops — WP-CLI commands, automation, multisite, search-replace
+- `dotagent-wordpress-wpds` [WordPress]: dotagent:WordPress:wpds — WordPress Design System
