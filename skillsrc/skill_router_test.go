@@ -41,6 +41,7 @@ func TestSkillRouterIsLeanAndHasIndex(t *testing.T) {
 	for _, required := range []string{
 		"Fast Routing Table",
 		"references/index.md",
+		"references/agents-index.md",
 		"~/.dotagen/config.yaml",
 		"1 process + 1–2 domain",
 	} {
@@ -59,5 +60,17 @@ func TestSkillRouterIsLeanAndHasIndex(t *testing.T) {
 	}
 	if !strings.Contains(idxText, "## Category Summary") {
 		t.Error("references/index.md missing Category Summary section")
+	}
+
+	agentIdx, err := ReadSkillFile(skillName + "/references/agents-index.md")
+	if err != nil {
+		t.Fatal(err)
+	}
+	agentIdxText := string(agentIdx)
+	if !strings.Contains(agentIdxText, "dotagent-voltagent-golang-pro") {
+		t.Error("references/agents-index.md missing dotagent-voltagent-golang-pro")
+	}
+	if !strings.Contains(agentIdxText, "dotagent-game-studios-game-designer") {
+		t.Error("references/agents-index.md missing dotagent-game-studios-game-designer")
 	}
 }

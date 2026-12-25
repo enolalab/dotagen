@@ -9,7 +9,10 @@ from collections import defaultdict
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SKILLS_DIR = ROOT / "skillsrc" / "data"
-OUT_PATH = SKILLS_DIR / "dotagent-enolalabs-skill-router" / "references" / "index.md"
+AGENTS_DIR = ROOT / "internal" / "builtin" / "agents"
+ROUTER_REFS_DIR = SKILLS_DIR / "dotagent-enolalabs-skill-router" / "references"
+OUT_PATH = ROUTER_REFS_DIR / "index.md"
+AGENTS_OUT_PATH = ROUTER_REFS_DIR / "agents-index.md"
 MAX_DESC_LEN = 96
 
 
@@ -87,6 +90,44 @@ def main() -> None:
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"Wrote {OUT_PATH} ({total} skills, {len(by_category)} categories, {OUT_PATH.stat().st_size} bytes)")
+
+    generate_agents_index()
+
+
+def generate_agents_index() -> None:
+    by_category: dict[str, list[tuple[str, str]]] = defaultdict(list)
+
+    for agent_file in sorted(AGENTS_DIR.glob("*.md")):
+        fm = parse_frontmatter(agent_file.read_text(encoding="utf-8", errors="replace"))
+        stem = agent_file.stem
+        category = fm.get("category") or "uncategorized"
+        if "," in category:
+            category = category.split(",", 1)[0].strip() or "uncategorized"
+        desc = clean_desc(fm.get("description", ""))
+        by_category[category].append((stem, desc))
+
+    total = sum(len(items) for items in by_category.values())
+    lines = [
+        "# dotagen Sub-Agent Index",
+        "",
+        f"Auto-generated catalog of **{total} built-in sub-agents** across **{len(by_category)} categories**. Do not edit manually; regenerate with `python3 scripts/generate-skill-index.py`.",
+        "",
+        "## Category Summary",
+        "",
+        "| Category | Count |",
+        "|---|---|",
+    ]
+    for cat in sorted(by_category, key=lambda c: (-len(by_category[c]), c)):
+        lines.append(f"| {cat} | {len(by_category[cat])} |")
+
+    for cat in sorted(by_category, key=lambda c: (-len(by_category[c]), c)):
+        lines.extend(["", f"## {cat}", ""])
+        for stem, desc in sorted(by_category[cat], key=lambda item: item[0]):
+            lines.append(f"- `{stem}`: {desc}" if desc else f"- `{stem}`")
+
+    AGENTS_OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    AGENTS_OUT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"Wrote {AGENTS_OUT_PATH} ({total} agents, {len(by_category)} categories, {AGENTS_OUT_PATH.stat().st_size} bytes)")
 
 
 if __name__ == "__main__":
