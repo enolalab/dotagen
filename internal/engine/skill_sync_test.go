@@ -204,3 +204,37 @@ func TestRenderAllSkillsDeploysCloudflareSecurityAudit(t *testing.T) {
 		require.Equal(t, wantAbs, gotAbs, res.Target)
 	}
 }
+
+func TestFindDotagenSkillSymlinksDetectsDirectorySymlinks(t *testing.T) {
+	if runtime.GOOS == "windows" {
+		t.Skip("symlink discovery test targets POSIX mode bits")
+	}
+
+	root := t.TempDir()
+	dotgenDir := filepath.Join(root, ".dotagen")
+	projectDir := filepath.Join(root, "project")
+	targetDir := filepath.Join(dotgenDir, ".generated", "claude-code", "skills", "dotagent-demo-skill")
+	require.NoError(t, os.MkdirAll(targetDir, 0o755))
+
+	skillsDir := filepath.Join(projectDir, config.ClaudeCodeSkillPath)
+	require.NoError(t, os.MkdirAll(skillsDir, 0o755))
+
+	linkPath := filepath.Join(skillsDir, "dotagent-demo-skill")
+	require.NoError(t, os.Symlink(targetDir, linkPath))
+
+	brokenPath := filepath.Join(skillsDir, "dotagent-broken-skill")
+	require.NoError(t, os.Symlink(filepath.Join(dotgenDir, "missing-target"), brokenPath))
+
+	links, err := FindDotagenSkillSymlinks(projectDir, dotgenDir)
+	require.NoError(t, err)
+	require.Len(t, links, 2)
+
+	byName := map[string]SymlinkInfo{}
+	for _, l := range links {
+		byName[l.Agent] = l
+	}
+	require.Contains(t, byName, "dotagent-demo-skill")
+	require.False(t, byName["dotagent-demo-skill"].Broken)
+	require.Contains(t, byName, "dotagent-broken-skill")
+	require.True(t, byName["dotagent-broken-skill"].Broken)
+}

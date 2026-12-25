@@ -109,9 +109,6 @@ func FindDotagenSkillSymlinks(projectDir string, dotgenDir string) ([]SymlinkInf
 		for _, entry := range entries {
 			name := entry.Name()
 			fullPath := filepath.Join(fullDir, name)
-			if !entry.IsDir() {
-				continue
-			}
 			if !strings.HasPrefix(name, "dotagent-") && !strings.HasPrefix(name, "ds-") {
 				continue
 			}
@@ -119,8 +116,10 @@ func FindDotagenSkillSymlinks(projectDir string, dotgenDir string) ([]SymlinkInf
 			if err != nil {
 				continue
 			}
-			if !isLink && runtime.GOOS != "windows" {
-				continue
+			if !isLink {
+				if runtime.GOOS != "windows" || !entry.IsDir() {
+					continue
+				}
 			}
 			var target string
 			broken := false

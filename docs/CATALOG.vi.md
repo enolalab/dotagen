@@ -530,10 +530,24 @@ dotagen serve   # Mở dashboard tại http://localhost:7890
 
 ---
 
+## 📌 Snapshot Vendor Đã Pin
+
+Các snapshot MIT được pin riêng và đóng gói trực tiếp trong `dotagen`:
+
+| Skill ID | Vendor | Category | Nguồn | Mô tả |
+|---|---|---|---|---|
+| `dotagent-cloudflare-security-audit` | `cloudflare` | Security | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Audit bảo mật source-first (unit review, diff review, threat model, 6-phase audit, 85 file) |
+| `dotagent-nutlope-hallmark` | `Nutlope` | Frontend & UI | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Đánh giá design system & độ hoàn thiện giao diện |
+| `dotagent-qingyuna-answer-me-with-html` | `QingYunA` | Frontend & UI | [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) | Trình bày câu trả lời bằng HTML tương tác |
+| `dotagent-haidrrrry-remotion-motion-graphics` | `haidrrrry` | Documents & Content | [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) | Thiết kế motion graphics & pattern cho Remotion |
+| `dotagent-fernandokaraka-remotion-motion-graphics` | `fernandokaraka` | Documents & Content | [fernandokaraka/remotion-motion-graphics-skill](https://github.com/fernandokaraka/remotion-motion-graphics-skill) | Scaffold & tối ưu motion graphics với Remotion |
+
+---
+
 ## 📝 Nguồn gốc
 
 - **49 agents + 73 skills** Game Studios lấy từ [donchitos/claude-code-game-studios](https://github.com/donchitos/claude-code-game-studios) (MIT)
 - **154 agents** `dotagent-voltagent-*` lấy từ [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents)
 - **26 skills** `dotagent-mattpocock-*` lấy từ [mattpocock/skills](https://github.com/mattpocock/skills)
 - **14 skills** `dotagent-superpowers-*` lấy từ [obra/superpowers](https://github.com/obra/superpowers)
-- Các skill vendor còn lại lấy từ registry [awesome-agent-skills](https://github.com/enolalabs/awesome-agent-skills); [Hallmark](https://github.com/Nutlope/hallmark) là snapshot MIT riêng
+- Các skill vendor còn lại lấy từ registry [awesome-agent-skills](https://github.com/enolalabs/awesome-agent-skills); [Hallmark](https://github.com/Nutlope/hallmark), [answer-me-with-html](https://github.com/QingYunA/answer-me-with-html), [claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill), [remotion-motion-graphics-skill](https://github.com/fernandokaraka/remotion-motion-graphics-skill) và [security-audit-skill](https://github.com/cloudflare/security-audit-skill) là các snapshot MIT riêng

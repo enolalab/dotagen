@@ -514,6 +514,18 @@ function renderAgentFilters() {
 function setAgentState(st) { agentStateFilter = st; agentPage = 1; renderAgentFilters(); renderAgentsTable(); }
 function setCategory(cat) { categoryFilter = cat; agentPage = 1; renderAgentFilters(); renderAgentsTable(); }
 
+function normalizeSearchText(s) {
+    return (s || '').toLowerCase().replace(/[-_:/]+/g, ' ');
+}
+
+function matchesSearch(query, ...fields) {
+    const normQ = normalizeSearchText(query).trim();
+    if (!normQ) return true;
+    const tokens = normQ.split(/\s+/).filter(Boolean);
+    const haystack = normalizeSearchText(fields.filter(Boolean).join(' '));
+    return tokens.every(tok => haystack.includes(tok));
+}
+
 function getFilteredAgents() {
     let list = agents;
     if (agentStateFilter === 'enabled') list = list.filter(a => isEnabled(config.agents?.[a.name]));
@@ -525,11 +537,15 @@ function getFilteredAgents() {
         });
     }
     if (searchQuery) {
-        const q = searchQuery.toLowerCase();
         list = list.filter(a =>
-            a.name.toLowerCase().includes(q) ||
-            (a.description || '').toLowerCase().includes(q) ||
-            agentCategories(a).some(c => c.toLowerCase().includes(q))
+            matchesSearch(
+                searchQuery,
+                a.name,
+                shortName(a.name),
+                a.description,
+                ...agentCategories(a),
+                ...agentCategories(a).map(catLabel)
+            )
         );
     }
     return list;
@@ -749,12 +765,17 @@ function getFilteredSkills() {
         list = list.filter(sk => skillVendor(sk) === skillVendorFilter);
     }
     if (searchQuery) {
-        const q = searchQuery.toLowerCase();
         list = list.filter(sk =>
-            sk.name.toLowerCase().includes(q) ||
-            displaySkillName(sk).toLowerCase().includes(q) ||
-            skillVendor(sk).toLowerCase().includes(q) ||
-            (sk.description || '').toLowerCase().includes(q)
+            matchesSearch(
+                searchQuery,
+                sk.name,
+                shortName(sk.name),
+                displaySkillName(sk),
+                skillVendor(sk),
+                sk.description,
+                ...skillCategories(sk),
+                ...skillCategories(sk).map(catLabel)
+            )
         );
     }
     return list;
@@ -1442,7 +1463,10 @@ function quickPreview(agent, platform, type) {
 async function triggerSyncAll() {
     document.getElementById('footer-status').textContent = 'SYNCING…';
     try {
-        await api('/api/sync-skills', { method: 'POST' });
+        await Promise.all([
+            api('/api/sync', { method: 'POST' }),
+            api('/api/sync-skills', { method: 'POST' }),
+        ]);
         showSnackbar('All enabled agents & skills synced');
         await refreshStatus();
         document.getElementById('footer-status').textContent = 'READY';
@@ -1573,7 +1597,11 @@ searchInput.addEventListener('input', (e) => {
         agentPage = 1;
         if (currentView === 'agents') renderAgentsTable();
         else if (currentView === 'skills') renderSkillsTable();
-        else if (searchQuery) switchView('skills');
+        else if (searchQuery) {
+            const hasSkill = skills.some(sk => matchesSearch(searchQuery, sk.name, shortName(sk.name), displaySkillName(sk), skillVendor(sk), sk.description, ...skillCategories(sk), ...skillCategories(sk).map(catLabel)));
+            const hasAgent = agents.some(a => matchesSearch(searchQuery, a.name, shortName(a.name), a.description, ...agentCategories(a), ...agentCategories(a).map(catLabel)));
+            switchView(hasSkill || !hasAgent ? 'skills' : 'agents');
+        }
     }, 180);
 });
 

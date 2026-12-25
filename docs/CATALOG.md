@@ -529,10 +529,24 @@ dotagen serve   # Open the dashboard at http://localhost:7890
 
 ---
 
+## 📌 Pinned Vendor Snapshots
+
+Separately pinned MIT snapshots bundled directly inside `dotagen`:
+
+| Skill ID | Vendor | Category | Source | Description |
+|---|---|---|---|---|
+| `dotagent-cloudflare-security-audit` | `cloudflare` | Security | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Source-first defensive security audit & vulnerability review (unit review, diff review, threat model, 6-phase audit, 85 files) |
+| `dotagent-nutlope-hallmark` | `Nutlope` | Frontend & UI | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Design system & visual polish review skill |
+| `dotagent-qingyuna-answer-me-with-html` | `QingYunA` | Frontend & UI | [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) | Structured interactive HTML answer rendering |
+| `dotagent-haidrrrry-remotion-motion-graphics` | `haidrrrry` | Documents & Content | [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) | Motion design craft & Remotion patterns |
+| `dotagent-fernandokaraka-remotion-motion-graphics` | `fernandokaraka` | Documents & Content | [fernandokaraka/remotion-motion-graphics-skill](https://github.com/fernandokaraka/remotion-motion-graphics-skill) | Remotion motion graphics scaffolding & polish |
+
+---
+
 ## 📝 Sources
 
 - **49 agents + 73 skills** Game Studios from [donchitos/claude-code-game-studios](https://github.com/donchitos/claude-code-game-studios) (MIT)
 - **154 agents** `dotagent-voltagent-*` from [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents)
 - **26 skills** `dotagent-mattpocock-*` from [mattpocock/skills](https://github.com/mattpocock/skills)
 - **14 skills** `dotagent-superpowers-*` from [obra/superpowers](https://github.com/obra/superpowers)
-- The remaining vendor skills come from the [awesome-agent-skills](https://github.com/enolalabs/awesome-agent-skills) registry; [Hallmark](https://github.com/Nutlope/hallmark) is a separately pinned MIT snapshot
+- The remaining vendor skills come from the [awesome-agent-skills](https://github.com/enolalabs/awesome-agent-skills) registry; [Hallmark](https://github.com/Nutlope/hallmark), [answer-me-with-html](https://github.com/QingYunA/answer-me-with-html), [claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill), [remotion-motion-graphics-skill](https://github.com/fernandokaraka/remotion-motion-graphics-skill) and [security-audit-skill](https://github.com/cloudflare/security-audit-skill) are separately pinned MIT snapshots
