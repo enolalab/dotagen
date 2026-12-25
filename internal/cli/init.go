@@ -172,7 +172,7 @@ func autoInitIfNeeded() {
 func buildDefaultConfig(agentNames []string, skillNames []string, detectedPlatforms []string) string {
 	var sb strings.Builder
 	sb.WriteString("# dotagen configuration\n")
-	sb.WriteString("# Docs: https://github.com/enolalabs/dotagen\n")
+	sb.WriteString("# Docs: https://github.com/enolalab/dotagen\n")
 	sb.WriteString("#\n")
 	sb.WriteString("# All agents and skills are listed with empty targets (disabled).\n")
 	sb.WriteString("# Set targets to enable them. Examples:\n")

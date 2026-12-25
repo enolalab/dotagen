@@ -1,11 +1,11 @@
 #!/bin/sh
 # dotagen install script — downloads the latest release binary
-# Usage: curl -fsSL https://raw.githubusercontent.com/enolalabs/dotagen/main/install.sh | sh
-# Or:    wget -qO- https://raw.githubusercontent.com/enolalabs/dotagen/main/install.sh | sh
+# Usage: curl -fsSL https://raw.githubusercontent.com/enolalab/dotagen/main/install.sh | sh
+# Or:    wget -qO- https://raw.githubusercontent.com/enolalab/dotagen/main/install.sh | sh
 
 set -e
 
-REPO="enolalabs/dotagen"
+REPO="enolalab/dotagen"
 BINARY_NAME="dotagen"
 
 # ── Detect OS ──

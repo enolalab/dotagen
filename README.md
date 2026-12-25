@@ -35,13 +35,13 @@ Instead of writing and maintaining N sets of configurations for N platforms, you
 ### One-liner (Linux & macOS)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/enolalabs/dotagen/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/enolalab/dotagen/main/install.sh | sh
 ```
 
 Or with `wget`:
 
 ```bash
-wget -qO- https://raw.githubusercontent.com/enolalabs/dotagen/main/install.sh | sh
+wget -qO- https://raw.githubusercontent.com/enolalab/dotagen/main/install.sh | sh
 ```
 
 Supports **Linux** (amd64, arm64) and **macOS** (Intel, Apple Silicon). Automatically detects your OS/arch, downloads the latest release, and installs to `/usr/local/bin` (or `~/.local/bin` as fallback).
@@ -59,8 +59,8 @@ Checks for the latest version and self-updates in place.
 ### Windows (PowerShell)
 
 ```powershell
-$version = (Invoke-RestMethod "https://api.github.com/repos/enolalabs/dotagen/releases/latest").tag_name
-$url = "https://github.com/enolalabs/dotagen/releases/download/$version/dotagen_$($version.Substring(1))_windows_amd64.exe"
+$version = (Invoke-RestMethod "https://api.github.com/repos/enolalab/dotagen/releases/latest").tag_name
+$url = "https://github.com/enolalab/dotagen/releases/download/$version/dotagen_$($version.Substring(1))_windows_amd64.exe"
 mkdir "$env:USERPROFILE\bin" -Force -ErrorAction SilentlyContinue
 Invoke-WebRequest $url -OutFile "$env:USERPROFILE\bin\dotagen.exe"
 ```
@@ -83,7 +83,7 @@ go install github.com/enolalabs/dotagen/cmd/dotagen@latest
 #### Linux
 
 ```bash
-git clone https://github.com/enolalabs/dotagen.git
+git clone https://github.com/enolalab/dotagen.git
 cd dotagen
 make build
 sudo cp dotagen /usr/local/bin/
@@ -93,7 +93,7 @@ dotagen --version
 #### macOS
 
 ```bash
-git clone https://github.com/enolalabs/dotagen.git
+git clone https://github.com/enolalab/dotagen.git
 cd dotagen
 make build
 sudo cp dotagen /usr/local/bin/
@@ -104,7 +104,7 @@ dotagen --version
 #### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/enolalabs/dotagen.git
+git clone https://github.com/enolalab/dotagen.git
 cd dotagen
 go build -ldflags="-X github.com/enolalabs/dotagen/v2/internal/cli.version=dev" -o dotagen.exe .\cmd\dotagen
 mkdir "$env:USERPROFILE\bin" -Force -ErrorAction SilentlyContinue

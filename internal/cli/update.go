@@ -13,7 +13,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-const githubRepo = "enolalabs/dotagen"
+const githubRepo = "enolalab/dotagen"
 
 type ghRelease struct {
 	TagName string `json:"tag_name"`
