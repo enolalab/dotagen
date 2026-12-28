@@ -20,9 +20,17 @@ import (
 )
 
 const (
-	protocolVersion = "2024-11-05"
-	maxSearchLimit  = 20
-	defSearchLimit  = 8
+	protocolVersion    = "2024-11-05"
+	maxSearchLimit     = 20
+	defSearchLimit     = 8
+	serverInstructions = `dotagen provides lazy access to 847 local coding skills and 203 specialist sub-agents without bloating your system prompt.
+
+Automatic usage:
+1. For trivial questions, skip dotagen tools.
+2. For non-trivial tasks (planning, debugging, security audit, UI/design, Cloud/DB, testing, docs, game dev), call search_skills (and search_agents if delegating) with short keywords first.
+3. Pick the smallest effective set: at most 1 process skill + 1-2 domain skills (+ 1 specialist sub-agent when helpful).
+4. Call get_skill(id) or get_agent(id) to read and follow the instructions immediately in the current session — no symlink activation required.
+5. Call enable_item(id, platform, type) only when the user asks to keep a skill/agent enabled permanently on a platform.`
 )
 
 var (
@@ -124,6 +132,7 @@ func (s *Server) handleRequest(req rpcRequest) rpcResponse {
 					"name":    "dotagen",
 					"version": s.version,
 				},
+				"instructions": serverInstructions,
 			},
 		}
 	case "ping":

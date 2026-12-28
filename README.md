@@ -331,15 +331,87 @@ Shows the state of each agent/skill on each platform:
 
 ## MCP Server (Lazy Skill & Agent Loading)
 
-Run `dotagen mcp start -d` to launch a local background HTTP MCP server (`http://127.0.0.1:7891/mcp`) and automatically print copy-paste setup instructions for Claude Code, Cursor, Windsurf, Antigravity, GitHub Copilot, Codex, Gemini CLI, and OpenCode (~464 tokens upfront instead of loading all 847 skills & 203 agents into the system prompt):
+Run `dotagen mcp start -d` to launch a local background HTTP MCP server (`http://127.0.0.1:7891/mcp`) instead of loading all 847 skills & 203 agents into the system prompt (~464 tokens for `tools/list` + concise built-in `instructions` sent on `initialize` so agents automatically know when and how to search/load skills & agents on demand):
 
 ```bash
-dotagen mcp start -d          # Start in background on port 7891
+dotagen mcp start -d          # Start in background on port 7891 & print setup guide
 dotagen mcp status            # Check health, PID, and integration URL
 dotagen mcp stop              # Stop background daemon
 ```
 
-For stdio-only agents, use:
+### Connect Your Agent
+
+<details open>
+<summary><strong>Claude Code (CLI)</strong></summary>
+
+```bash
+# HTTP (background daemon)
+claude mcp add --transport http dotagen http://127.0.0.1:7891/mcp
+
+# Or stdio
+claude mcp add dotagen -- dotagen mcp
+```
+
+</details>
+
+<details>
+<summary><strong>Cursor / Windsurf / Antigravity / GitHub Copilot (<code>mcp.json</code>)</strong></summary>
+
+```json
+{
+  "mcpServers": {
+    "dotagen": {
+      "url": "http://127.0.0.1:7891/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><strong>OpenAI Codex (<code>~/.codex/config.toml</code>)</strong></summary>
+
+```toml
+[mcp_servers.dotagen]
+url = "http://127.0.0.1:7891/mcp"
+```
+
+</details>
+
+<details>
+<summary><strong>Gemini CLI (<code>~/.gemini/settings.json</code>)</strong></summary>
+
+```json
+{
+  "mcpServers": {
+    "dotagen": {
+      "httpUrl": "http://127.0.0.1:7891/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><strong>OpenCode (<code>opencode.json</code>)</strong></summary>
+
+```json
+{
+  "mcp": {
+    "dotagen": {
+      "type": "remote",
+      "url": "http://127.0.0.1:7891/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><strong>Stdio fallback (any MCP client)</strong></summary>
 
 ```json
 {
@@ -351,6 +423,8 @@ For stdio-only agents, use:
   }
 }
 ```
+
+</details>
 
 Tools exposed:
 - `search_skills` / `get_skill` — search and load a single `SKILL.md` (with `references/` list) on demand

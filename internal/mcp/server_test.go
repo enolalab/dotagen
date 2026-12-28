@@ -123,6 +123,13 @@ func TestStdioHandshakeAndErrors(t *testing.T) {
 	initRes := resps[0].Result.(map[string]any)
 	require.Equal(t, protocolVersion, initRes["protocolVersion"])
 	require.Equal(t, "dotagen", initRes["serverInfo"].(map[string]any)["name"])
+	inst, ok := initRes["instructions"].(string)
+	require.True(t, ok)
+	require.NotEmpty(t, inst)
+	require.Less(t, len(inst), 1024)
+	for _, needle := range []string{"search_skills", "search_agents", "get_skill", "get_agent", "enable_item"} {
+		require.Contains(t, inst, needle)
+	}
 
 	require.Nil(t, resps[1].Error)
 
