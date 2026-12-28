@@ -195,6 +195,7 @@ All skills are **disabled by default**. You decide which skills to enable and fo
 | VoltAgent | 4 | Developer Tools |
 | Callstack | 3 | Frontend & UI |
 | Cypress | 3 | Testing & QA |
+| enolalabs | 3 | Developer Tools |
 | Google Gemini | 3 | AI & Machine Learning |
 | Neon | 3 | Databases & Data |
 | Angular | 2 | Frontend & UI |
@@ -322,12 +323,23 @@ Shows the state of each agent/skill on each platform:
 | `dotagen skill delete <name>` | Delete a skill directory and config entry |
 | `dotagen serve` | Start web dashboard at `http://localhost:7890` |
 | `dotagen mcp` | Run stdio MCP server for on-demand skill/agent discovery |
+| `dotagen mcp start [-d]` | Start HTTP MCP server (`-d` runs in background and prints integration guide) |
+| `dotagen mcp status` | Check background MCP server status and print agent setup guide |
+| `dotagen mcp stop` | Stop the background MCP server |
 | `dotagen update` | Update dotagen to the latest version |
 | `dotagen version` | Print version |
 
 ## MCP Server (Lazy Skill & Agent Loading)
 
-Run `dotagen mcp` to expose a lightweight stdio MCP server (~464 tokens upfront instead of loading all 847 skills & 203 agents into the system prompt):
+Run `dotagen mcp start -d` to launch a local background HTTP MCP server (`http://127.0.0.1:7891/mcp`) and automatically print copy-paste setup instructions for Claude Code, Cursor, Windsurf, Antigravity, GitHub Copilot, Codex, Gemini CLI, and OpenCode (~464 tokens upfront instead of loading all 847 skills & 203 agents into the system prompt):
+
+```bash
+dotagen mcp start -d          # Start in background on port 7891
+dotagen mcp status            # Check health, PID, and integration URL
+dotagen mcp stop              # Stop background daemon
+```
+
+For stdio-only agents, use:
 
 ```json
 {
@@ -351,14 +363,13 @@ Tools exposed:
 dotagen serve
 ```
 
-Starts a web dashboard at `http://localhost:7890` with the following features:
+Starts a **Modern Minimal** web dashboard (Light & Dark mode, precompiled static Tailwind CSS — works offline with zero CDN dependency) at `http://localhost:7890` with the following features:
 
-- **Overview** — Stats, category distribution, platform health, symlink status
-- **Agent Library** — Matrix view: toggle agents across 8 platforms, bulk column toggle
-- **Skill Library** — Matrix view: toggle 769 skills across 8 platforms, filter by category/vendor
-- **Status** — View all symlinks (agents + skills) with type badges, Fix Broken button
-- **Preview** — View rendered output for each platform
-- **Clean / Reinit** — Remove all symlinks or reinitialize from built-in library
+- **Overview** — Enabled vs total KPIs for agents & skills, sync health, 8-platform sync cards, category distribution, recent symlink status, and safely separated actions (`Sync All` / `Fix Broken` vs `Reinit` / `Clean All`)
+- **Agent Library** — Scannable rows with `All / Enabled / Disabled` and category filters, 8 toggleable platform chips, and bulk action bar
+- **Skill Library** — Browse all 847 skills with normalized multi-token search (`⌘K`), status/category/vendor filters, platform toggle chips, and bulk action bar
+- **Detail & Edit Drawer** — Slide-over inspector with target toggles, Markdown source editor, and live per-platform output preview
+- **Sync Status** — Filterable symlink table (`All / Synced / Broken`) with one-click path copy, row-level `Fix Link` / `Preview`, and `Fix Broken` / `Clean All`
 
 ### Screenshots
 
@@ -370,14 +381,14 @@ Starts a web dashboard at `http://localhost:7890` with the following features:
 </details>
 
 <details>
-<summary><strong>Agent Library (Matrix View)</strong></summary>
+<summary><strong>Agent Library</strong></summary>
 
 ![Agent Library](docs/screenshots/agent-library.png)
 
 </details>
 
 <details>
-<summary><strong>Skill Library (Matrix View)</strong></summary>
+<summary><strong>Skill Library</strong></summary>
 
 ![Skill Library](docs/screenshots/skill-library.png)
 
@@ -559,6 +570,9 @@ make clean     # Remove build artifacts
 │   ├── engine/                  # Renderer & symlink manager
 │   │   ├── renderer.go          # Agent renderer
 │   │   └── skill_renderer.go    # Skill renderer
+│   ├── mcp/                     # Stdio MCP server (lazy skill/agent loading)
+│   │   ├── server.go
+│   │   └── server_test.go
 │   ├── platform/                # Platform adapters
 │   │   ├── adapter.go           # Agent adapter interface
 │   │   ├── skill_adapter.go     # Skill adapter interface
@@ -575,12 +589,13 @@ make clean     # Remove build artifacts
 │       ├── server.go
 │       ├── api.go               # Agent API
 │       ├── skill_api.go         # Skill API
-│       └── static/
+│       └── static/              # index.html, app.js, style.css, tailwind.css
 ├── skillsrc/                    # Built-in skills (go:embed)
 │   ├── embed.go
 │   └── data/                    # 847 skill directories
 ├── scripts/
 │   ├── fetch-official-skills.py # Skill fetcher from awesome-agent-skills
+│   ├── generate-skill-index.py  # Index generator for dotagent-enolalabs-skill-router
 │   └── import-game-studios.py   # Importer for claude-code-game-studios agents/skills
 ├── go.mod
 ├── Makefile
@@ -599,8 +614,8 @@ make clean     # Remove build artifacts
 **Cutting a release:**
 
 ```bash
-git tag v2.9.0
-git push origin v2.9.0
+git tag v2.15.0
+git push origin v2.15.0
 ```
 
 The binaries are named `dotagen_<version>_<os>_<arch>[.exe]`, which is exactly what `install.sh` and `dotagen update` expect.
