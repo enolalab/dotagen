@@ -1,5 +1,6 @@
 /dotagen
 /bin/
+/data/
 /dist/
 /main
 *.exe
